@@ -118,13 +118,13 @@ const eras = [
     year: '2024–Present',
     period: 'Current',
     role: 'VBA Business Analyst — Shuei Trading',
-    summary: 'JARVIS Dashboard, supplier comparison, e-commerce reporting, 48 releases, 3,348 VBA hours.',
-    detail: 'Built JARVIS Dashboard (VBS-PS1-BAT-HTML) — a one-click automation system that reduced daily operations from 20 minutes to 3. Built OneDrive → VBS → Outlook email automation pipeline and PO Approval WatchFolder. Led INV team with 100+ active templates and 20K lines of code. Built Supplier Comparison system handling 100+ non-standardized supplier files. Developed Lazada, Shopee, Zalora, Qoo10, and eBay monthly report templates. Expanded into BAT, VBS, PowerShell, web scraping, task monitoring, and HTML reporting. Completed 48 version releases with full SOPs. Averaged 80%+ VBA time allocation (3,348 hours across 2 years).',
+    summary: 'JARVIS Dashboard, supplier comparison, e-commerce reporting, 50+ releases, 4,000+ VBA hours.',
+    detail: 'Built JARVIS Dashboard (VBS-PS1-BAT-HTML) — a one-click automation system that reduced daily operations from 20 minutes to 3. Built OneDrive → VBS → Outlook email automation pipeline and PO Approval WatchFolder. Led INV team with 100+ active templates and 20K lines of code. Built Supplier Comparison system handling 100+ non-standardized supplier files. Developed Lazada, Shopee, Zalora, Qoo10, and eBay monthly report templates. Expanded into BAT, VBS, PowerShell, web scraping, task monitoring, and HTML reporting. Completed 50+ version releases with full SOPs. Averaged 80%+ VBA time allocation (4,000+ hours).',
     metrics: [
-      { label: 'VBA Hours', value: '3,348' },
+      { label: 'VBA Hours', value: '4,000+' },
       { label: 'Templates', value: '100+' },
       { label: 'LoC', value: '20K' },
-      { label: 'Releases', value: '48' },
+      { label: 'Releases', value: '50+' },
     ],
     highlights: [
       'Built JARVIS Dashboard (VBS-PS1-BAT-HTML): daily ops 20min→3min',
@@ -133,8 +133,8 @@ const eras = [
       'Supplier Comparison System: 100+ non-standardized files automated',
       'E-commerce reports: Lazada, Shopee, Zalora, Qoo10, eBay',
       'Served 3 departments simultaneously + INV team cross-service',
-      '48 version releases with full SOPs and training documentation',
-      '80%+ VBA time allocation: 3,348 hours across 2 years',
+      '50+ version releases with full SOPs and training documentation',
+      '80%+ VBA time allocation: 4,000+ hours',
     ],
   },
   {

@@ -247,9 +247,9 @@ export default function DashboardPage() {
    ═══════════════════════════════════════════ */
 
 const kpis = [
-  { value: 4100, suffix: '+', prefix: '', label: 'Total VBA Hours', trend: '+18% YoY' },
+  { value: 4000, suffix: '+', prefix: '', label: 'Total VBA Hours', trend: '+18% YoY' },
   { value: 20, suffix: 'K', prefix: '', label: 'Lines of Code', trend: '+25% YoY' },
-  { value: 48, suffix: '+', prefix: '', label: 'Version Releases', trend: '24 in 2024 alone' },
+  { value: 50, suffix: '+', prefix: '', label: 'Version Releases', trend: '24 in 2024 alone' },
   { value: 6, suffix: '', prefix: '', label: 'Departments Served', trend: 'Finance → INV' },
 ];
 

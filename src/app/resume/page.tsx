@@ -259,7 +259,7 @@ const summary = (
 
 const skillGroups = [
   { cat: 'Python & Data Analysis', items: 'Python, Pandas, NumPy, Playwright/Selenium web scraping, data pipelines, HTML reporting, MySQL (data extraction).' },
-  { cat: 'Advanced Excel & Automation', items: 'Excel (12 yrs), VBA, Pivot tables, Power Query (M), VBS, BAT, PowerShell, Task Scheduler, Outlook automation. 100+ templates, 48 releases.' },
+  { cat: 'Advanced Excel & Automation', items: 'Excel (12 yrs), VBA, Pivot tables, Power Query (M), VBS, BAT, PowerShell, Task Scheduler, Outlook automation. 100+ templates, 50+ releases.' },
   { cat: 'Web & Frontend', items: 'TypeScript / JavaScript (expert), Next.js, React, Tailwind CSS v4, framer-motion, HTML5, CSS3, Node.js.' },
   { cat: 'AI & DevOps', items: 'OpenClaw agentic AI, Ollama local LLMs, DeepSeek API, 12+ AI-built projects, Git, Docker, Vercel, Supabase.' },
   { cat: 'Business', items: 'SOP documentation, 21CFR compliance, requirements gathering, cross-department collaboration, team leadership.' },
@@ -275,8 +275,8 @@ const experience = [
       'Automated email drafting pipeline: OneDrive → VBS → Outlook. Implemented PO Approval WatchFolder.',
       'Led INV team with 100+ active templates, 20K lines of code. Cross-department service: 5 teams.',
       'Built Supplier Comparison System processing 100+ non-standardized supplier Excel files.',
-      'Developed e-commerce monthly reports: Lazada, Shopee, Zalora, Qoo10, eBay. 48 version releases.',
-      'Averaged 80%+ VBA time allocation: 3,348 hours across 2 years.',
+      'Developed e-commerce monthly reports: Lazada, Shopee, Zalora, Qoo10, eBay. 50+ version releases.',
+      'Averaged 80%+ VBA time allocation: 4,000+ hours.',
     ],
   },
   {
@@ -297,7 +297,7 @@ const achievements = [
   { metric: '20min → 3min', title: 'JARVIS Dashboard', desc: 'Multi-technology automation system. One-click daily operations for entire INV team.' },
   { metric: '20K', title: 'Lines of Production Code', desc: 'Accumulated in active VBA templates. All version-controlled with release protocol.' },
   { metric: '100+', title: 'Templates Created', desc: 'Active across 6 departments. Standardized with SOPs and training documentation.' },
-  { metric: '48 releases', title: 'Formal Version Control', desc: 'Numbered releases since 2024. Full SOPs, Quality checklists, training records.' },
+  { metric: '50+ releases', title: 'Formal Version Control', desc: 'Numbered releases since 2024. Full SOPs, Quality checklists, training records.' },
   { metric: '6 departments', title: 'Cross-Organization Reach', desc: 'Finance, Purchasing, E-commerce, Inventory, Lab, Operations. 3 simultaneously.' },
 ];
 
@@ -335,8 +335,8 @@ VBA Business Analyst | Shuei Trading | 2024–Present
 • Automated email drafting pipeline: OneDrive → VBS → Outlook. PO Approval WatchFolder
 • Led INV team: 100+ active templates, 20K lines of production code. 5-team cross-dept service
 • Built Supplier Comparison System processing 100+ non-standardized supplier files
-• E-commerce monthly reports: Lazada, Shopee, Zalora, Qoo10, eBay. 48 version releases
-• Averaged 80%+ VBA time allocation: 3,348 hours across 2 years
+• E-commerce monthly reports: Lazada, Shopee, Zalora, Qoo10, eBay. 50+ version releases
+• Averaged 80%+ VBA time allocation: 4,000+ hours
 
 LIS Project Manager & Lab Assistant Manager | DNA Labs | 2016–2023
 • First VBA: reduced Manager KPI report from 2 days to 3 hours. Cut workload 50%
@@ -349,7 +349,7 @@ KEY ACHIEVEMENTS
 20min → 3min   — JARVIS Dashboard: Multi-technology automation system
 20K           — Lines of Production Code: Version-controlled with release protocol
 100+ templates — Active across 6 departments, standardized with SOPs
-48 releases    — Formal version control with Quality checklists since 2024
+50+ releases    — Formal version control with Quality checklists since 2024
 
 EDUCATION & LANGUAGES
 Honoured Degree in Microbiology from UPM (graduate on 2010)
