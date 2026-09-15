@@ -34,7 +34,7 @@ export const faqData: FaqEntry[] = [
   },
   {
     q: ['How old are you?', "What's your age?", 'When were you born?'],
-    a: "I'm 40 — and I've packed about 60 years of experience into those 40. 😄 Started in a lab coat, now I'm building AI-powered automation systems. Age is just a number, but 3,348 VBA hours? That's a statistic.",
+    a: "I'm 40 — and I've packed about 60 years of experience into those 40. 😄 Started in a lab coat, now I'm building AI-powered automation systems. Age is just a number, but 4,000+ VBA hours? That's a statistic.",
     k: ['age', 'old', 'born', '40'],
   },
 
@@ -43,7 +43,7 @@ export const faqData: FaqEntry[] = [
   // ═══════════════════════════════════════════
   {
     q: ['What experience do you have?', 'Tell me about your experience', "What's your background?", 'What have you done?', 'Walk me through your resume'],
-    a: "12 years, 2 companies, 1 obsession with making computers do the boring stuff. 💼\n\n• 2014-2023: DNA Labs — Lab Executive → Assistant Manager → VBA Developer. Built COVID-19 sample tracking (150K samples!), led LIS projects, discovered VBA and never looked back.\n• 2024-Present: Shuei Trading — VBA Business Analyst. Built JARVIS Dashboard, Supplier Comparison System, e-commerce reporting for 5 platforms. 48 releases, 100+ templates, 20K lines of code.\n\nSide quest: 12+ web/AI projects built with OpenClaw. I collect skills like Pokémon.",
+    a: "12 years, 2 companies, 1 obsession with making computers do the boring stuff. 💼\n\n• 2014-2023: DNA Labs — Lab Executive → Assistant Manager → VBA Developer. Built COVID-19 sample tracking (150K samples!), led LIS projects, discovered VBA and never looked back.\n• 2024-Present: Shuei Trading — VBA Business Analyst. Built JARVIS Dashboard, Supplier Comparison System, e-commerce reporting for 5 platforms. 50+ releases, 100+ templates, 20K lines of code.\n\nSide quest: 12+ web/AI projects built with OpenClaw. I collect skills like Pokémon.",
     k: ['experience', 'background', 'resume', 'history', 'career', 'done', 'walk through'],
   },
   {
@@ -77,13 +77,13 @@ export const faqData: FaqEntry[] = [
   },
   {
     q: ['How many VBA templates have you built?', 'How many templates?', 'What have you built?', 'How much VBA have you written?'],
-    a: '100+ active templates. 20,000+ lines of VBA code. 48 version releases. 📊\n\nEvery template has version control, SOPs, and quality checklists — because code without documentation is just a mystery waiting to happen.',
+    a: '100+ active templates. 20,000+ lines of VBA code. 50+ version releases. 📊\n\nEvery template has version control, SOPs, and quality checklists — because code without documentation is just a mystery waiting to happen.',
     k: ['template', 'templates', 'how many', 'build', 'built', 'written', 'count', 'number', '100+', '20k'],
   },
   {
     q: ['How many hours of VBA have you done?', 'VBA hours?', 'How much time on VBA?', 'Total VBA time?'],
-    a: '3,348 hours across 2 years. That\'s ~140 hours/month of pure VBA. 📈\n\nFor perspective: that\'s 139 full 24-hour days. Or 418 eight-hour workdays. Or approximately enough time to watch the entire Lord of the Rings extended trilogy 290 times. I choose to spend it automating spreadsheets. What can I say — I know what I like.',
-    k: ['hour', 'hours', 'time', 'vba time', '3348', 'total', 'how long'],
+    a: '4,000+ hours. That\'s ~167 hours/month of pure VBA. 📈\n\nFor perspective: that\'s 167 full 24-hour days. Or 500 eight-hour workdays. Or approximately enough time to watch the entire Lord of the Rings extended trilogy 348 times. I choose to spend it automating spreadsheets. What can I say — I know what I like.',
+    k: ['hour', 'hours', 'time', 'vba time', '4000', 'total', 'how long'],
   },
   {
     q: ['What automation tools do you use?', 'What technologies do you use for automation?', 'Tech stack for VBA?', 'What software do you use?'],
@@ -101,7 +101,7 @@ export const faqData: FaqEntry[] = [
   },
   {
     q: ['Do you use any LLM tokens?', 'What AI models do you use?', 'Which LLMs?', 'What language models?', 'DeepSeek?', 'Ollama?'],
-    a: "Oh, I track tokens like a day trader tracks candlesticks! 📊\n\nMy setup:\n• Ollama (local, FREE): Qwen2.5-Coder 7B & Qwen3.5 9B — runs on my laptop, handles 37% of all tasks at $0 cost\n• DeepSeek Chat: Main workhorse — $0.27/M input, $1.10/M output. Handles trading scans, newsletters, analysis\n• DeepSeek Reasoner: Heavy artillery for complex problems — $1.36/M input, $5.44/M output\n\nTotal cost? About $1.07/month. That's less than one teh tarik. My AI runs on pocket change and still produces 3,348 hours of VBA. Efficiency isn't just what I build — it's how I build.",
+    a: "Oh, I track tokens like a day trader tracks candlesticks! 📊\n\nMy setup:\n• Ollama (local, FREE): Qwen2.5-Coder 7B & Qwen3.5 9B — runs on my laptop, handles 37% of all tasks at $0 cost\n• DeepSeek Chat: Main workhorse — $0.27/M input, $1.10/M output. Handles trading scans, newsletters, analysis\n• DeepSeek Reasoner: Heavy artillery for complex problems — $1.36/M input, $5.44/M output\n\nTotal cost? About $1.07/month. That's less than one teh tarik. My AI runs on pocket change and still produces 4,000+ hours of VBA. Efficiency isn't just what I build — it's how I build.",
     k: ['llm', 'token', 'model', 'ai model', 'deepseek', 'ollama', 'qwen', 'language model', 'gpt', 'claude'],
   },
   {
@@ -125,7 +125,7 @@ export const faqData: FaqEntry[] = [
   },
   {
     q: ['What is your greatest strength?', 'What are you good at?', 'What makes you unique?', 'Why should I hire you?'],
-    a: "I turn \"we've always done it this way\" into \"wait, the computer does that now?\" 💪\n\nMy real strength: I see automation opportunities that most people walk past every day. Where others see repetitive work as \"just part of the job,\" I see a system waiting to be built. 20-minute daily ops? Now 3 minutes. 2-day reports? Now 3 hours. 100 supplier files in different formats? One standardized output.\n\nBut the secret sauce isn't just technical — it's that I document EVERYTHING. 48 releases, zero rollbacks. SOPs, quality checklists, training records. I don't just build the tool; I make sure anyone can use it after I'm gone.\n\nHire me if you want someone who treats your boring, repetitive processes like personal enemies and eliminates them with extreme prejudice. 😤",
+    a: "I turn \"we've always done it this way\" into \"wait, the computer does that now?\" 💪\n\nMy real strength: I see automation opportunities that most people walk past every day. Where others see repetitive work as \"just part of the job,\" I see a system waiting to be built. 20-minute daily ops? Now 3 minutes. 2-day reports? Now 3 hours. 100 supplier files in different formats? One standardized output.\n\nBut the secret sauce isn't just technical — it's that I document EVERYTHING. 50+ releases, zero rollbacks. SOPs, quality checklists, training records. I don't just build the tool; I make sure anyone can use it after I'm gone.\n\nHire me if you want someone who treats your boring, repetitive processes like personal enemies and eliminates them with extreme prejudice. 😤",
     k: ['strength', 'good at', 'unique', 'hire', 'why you', 'best', 'greatest strength', 'superpower'],
   },
   {
@@ -150,7 +150,7 @@ export const faqData: FaqEntry[] = [
   },
   {
     q: ['Why did you leave your previous job?', 'Why did you switch companies?', 'Why Shuei Trading?', 'Why did you move from DNA Labs?'],
-    a: "I didn't leave — I leveled up. 🎮\n\nDNA Labs gave me 9 amazing years. I grew from lab executive to assistant manager to VBA developer. I automated sample tracking during COVID, built 5 web search pages, and discovered my automation superpower.\n\nBut by 2024, I had outgrown the role. I was a VBA developer trapped in a lab setting. Shuei Trading offered me a pure VBA Business Analyst position — serving 3 departments, building from scratch, and applying everything I'd learned to a completely new industry.\n\nIt was scary. New industry, new people, new challenges. But I trusted my automation skills to transfer — and they did. 48 releases later, I'm still proving every day that good processes work anywhere.",
+    a: "I didn't leave — I leveled up. 🎮\n\nDNA Labs gave me 9 amazing years. I grew from lab executive to assistant manager to VBA developer. I automated sample tracking during COVID, built 5 web search pages, and discovered my automation superpower.\n\nBut by 2024, I had outgrown the role. I was a VBA developer trapped in a lab setting. Shuei Trading offered me a pure VBA Business Analyst position — serving 3 departments, building from scratch, and applying everything I'd learned to a completely new industry.\n\nIt was scary. New industry, new people, new challenges. But I trusted my automation skills to transfer — and they did. 50+ releases later, I'm still proving every day that good processes work anywhere.",
     k: ['leave', 'left', 'switch', 'move', 'dna labs', 'shuei trading', 'why change', 'previous job'],
   },
   {
@@ -160,7 +160,7 @@ export const faqData: FaqEntry[] = [
   },
   {
     q: ['How do you prioritize tasks?', 'How do you manage your time?', 'What is your workflow?', 'How do you stay organized?'],
-    a: "Versioned releases. Ruthless prioritization. And a very opinionated task list. 📋\n\nEvery request goes through the same filter: Is this a MUST for this release? If yes, it ships. If no, it goes to the next version. No exceptions. No feature sneaking into production.\n\nMy 48 releases prove this works. Each one has a defined scope, documented changes, and stakeholder sign-off. I don't do \"urgent but not important\" — those are the productivity killers.\n\nDaily workflow: Check automated systems → prioritize the day → deep work blocks → document everything → shut down. Rinse, repeat, and occasionally celebrate with coffee. ☕",
+    a: "Versioned releases. Ruthless prioritization. And a very opinionated task list. 📋\n\nEvery request goes through the same filter: Is this a MUST for this release? If yes, it ships. If no, it goes to the next version. No exceptions. No feature sneaking into production.\n\nMy 50+ releases prove this works. Each one has a defined scope, documented changes, and stakeholder sign-off. I don't do \"urgent but not important\" — those are the productivity killers.\n\nDaily workflow: Check automated systems → prioritize the day → deep work blocks → document everything → shut down. Rinse, repeat, and occasionally celebrate with coffee. ☕",
     k: ['prioritize', 'priority', 'time management', 'organize', 'workflow', 'manage time', 'task', 'tasks'],
   },
   {
@@ -179,7 +179,7 @@ export const faqData: FaqEntry[] = [
   },
   {
     q: ['What is your strongest skill?', 'Best skill?', 'What are you best at?', 'Core competency?'],
-    a: "VBA automation — and I'll fight anyone who calls it a \"legacy skill.\" 🥊\n\nBut my REAL strongest skill? Seeing the automation opportunity that everyone else is too busy to notice. Technical skills can be learned. The ability to look at a repetitive process and instantly map out the automation pipeline? That's 12 years of pattern recognition.\n\nAlso: documentation. I know, I know — documentation isn't sexy. But you know what's less sexy? Inheriting a system with zero docs and having to reverse-engineer it. My 48 releases all ship with SOPs, quality checklists, and training records. That's not just skill — it's respect for the next person.",
+    a: "VBA automation — and I'll fight anyone who calls it a \"legacy skill.\" 🥊\n\nBut my REAL strongest skill? Seeing the automation opportunity that everyone else is too busy to notice. Technical skills can be learned. The ability to look at a repetitive process and instantly map out the automation pipeline? That's 12 years of pattern recognition.\n\nAlso: documentation. I know, I know — documentation isn't sexy. But you know what's less sexy? Inheriting a system with zero docs and having to reverse-engineer it. My 50+ releases all ship with SOPs, quality checklists, and training records. That's not just skill — it's respect for the next person.",
     k: ['strongest', 'best', 'skill', 'core', 'competency', 'expert', 'expertise'],
   },
 

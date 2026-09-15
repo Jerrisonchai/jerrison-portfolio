@@ -196,10 +196,10 @@ export function Portfolio() {
    ═══════════════════════════════════════════ */
 
 const heroMetrics = [
-  { value: 4100, suffix: '+', label: 'VBA Hours' },
+  { value: 4000, suffix: '+', label: 'VBA Hours' },
   { value: 100, suffix: '+', label: 'Templates' },
   { value: 20, suffix: 'K', label: 'LoC' },
-  { value: 48, suffix: '+', label: 'Releases' },
+  { value: 50, suffix: '+', label: 'Releases' },
 ];
 
 const skills = [
@@ -219,8 +219,8 @@ const experience = [
     era: '2024–Present',
     year: '2024',
     role: 'VBA Business Analyst — Shuei Trading',
-    desc: 'Built JARVIS Dashboard (VBS-PS1-BAT-HTML): one-click automation reducing daily operations from 20 minutes to 3. Automated email drafting (OneDrive → VBS → Outlook) and PO Approval WatchFolder. Led INV team with 100+ active templates and 20K lines of code. Built Supplier Comparison system handling 100+ non-standardized supplier files. Developed Lazada/Shopee/Zalora/Qoo10/eBay monthly report templates. 48 version releases. Averaged 80%+ VBA time allocation (3,348 hours across 2 years).',
-    highlights: ['JARVIS Dashboard', '48 Releases', '20min→3min', '3,348 hrs'],
+    desc: 'Built JARVIS Dashboard (VBS-PS1-BAT-HTML): one-click automation reducing daily operations from 20 minutes to 3. Automated email drafting (OneDrive → VBS → Outlook) and PO Approval WatchFolder. Led INV team with 100+ active templates and 20K lines of code. Built Supplier Comparison system handling 100+ non-standardized supplier files. Developed Lazada/Shopee/Zalora/Qoo10/eBay monthly report templates. 50+ version releases. Averaged 80%+ VBA time allocation (4,000+ hours).',
+    highlights: ['JARVIS Dashboard', '50+ Releases', '20min→3min', '4,000+ hrs'],
   },
   {
     era: '2020–2023',
@@ -252,7 +252,7 @@ const achievements = [
   { metric: '150,000', title: 'COVID Samples Managed', desc: 'Built live-forecast system regulating lab workload, setting cut-offs, and providing real-time Excel lists to Sales.' },
   { metric: '100+', title: 'VBA Templates Built', desc: 'Active templates maintained across 6 departments: Finance, Purchasing, E-commerce, Inventory, Lab, and Operations.' },
   { metric: '20K', title: 'Lines of VBA Code', desc: 'Accumulated in active production as of 2026. All code version-controlled with documented release protocol.' },
-  { metric: '48+', title: 'Version Releases', desc: 'Formal numbered releases with SOPs, training documentation, and Quality assurance checklists since 2024.' },
+  { metric: '50+', title: 'Version Releases', desc: 'Formal numbered releases with SOPs, training documentation, and Quality assurance checklists since 2024.' },
 ];
 
 const projects = [

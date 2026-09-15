@@ -16,7 +16,7 @@ export const metadata: Metadata = {
     default: 'Jerrison Chai — VBA Automation Architect & Full-Stack Developer',
     template: '%s — Jerrison Chai',
   },
-  description: '12 years evolving from lab technician to multi-department automation lead. 100+ VBA templates, 20K lines of code, JARVIS Dashboard. 48 releases, 3,348 VBA hours. Kuala Lumpur, Malaysia.',
+  description: '12 years evolving from lab technician to multi-department automation lead. 100+ VBA templates, 20K lines of code, JARVIS Dashboard. 50+ releases, 4,000+ VBA hours. Kuala Lumpur, Malaysia.',
   keywords: ['VBA', 'Excel Automation', 'Business Analyst', 'Web Developer', 'Next.js', 'TypeScript', 'Python', 'Process Improvement', 'Kuala Lumpur', 'Full-Stack Developer'],
   authors: [{ name: 'Jerrison Chai' }],
   creator: 'Jerrison Chai',
@@ -35,7 +35,7 @@ export const metadata: Metadata = {
     siteName: 'Jerrison Chai — Portfolio',
     url: baseUrl,
     title: 'Jerrison Chai — VBA Automation Architect & Full-Stack Developer',
-    description: '12 years in VBA automation. 100+ templates, 20K LoC, 48 releases. JARVIS Dashboard builder.',
+    description: '12 years in VBA automation. 100+ templates, 20K LoC, 50+ releases. JARVIS Dashboard builder.',
     images: [{ url: ogImage, width: 1200, height: 630, alt: 'Jerrison Chai Portfolio' }],
   },
   twitter: {

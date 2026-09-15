@@ -98,7 +98,7 @@ export default function AboutPage() {
               </div>
             </div>
             <p>
-              In 2024, I joined <span className="text-white">Shuei Trading Sdn Bhd</span> as a VBA Business Analyst — bringing everything I built at DNA Labs into a new industry. Here I built the <span className="text-accent font-medium">JARVIS Dashboard</span> (VBS-PS1-BAT-HTML), a Supplier Comparison System, and e-commerce reporting for 5 platforms — all while maintaining 100+ templates and completing 50+ version releases across 3,000+ VBA hours.
+              In 2024, I joined <span className="text-white">Shuei Trading Sdn Bhd</span> as a VBA Business Analyst — bringing everything I built at DNA Labs into a new industry. Here I built the <span className="text-accent font-medium">JARVIS Dashboard</span> (VBS-PS1-BAT-HTML), a Supplier Comparison System, and e-commerce reporting for 5 platforms — all while maintaining 100+ templates and completing 50+ version releases across 4,000+ VBA hours.
             </p>
           </div>
         </motion.section>
@@ -122,7 +122,7 @@ export default function AboutPage() {
           <h2 className="text-xl font-semibold text-white mb-4">Work Style</h2>
           <div className="card space-y-4 text-zinc-400 text-sm leading-relaxed">
             <p><span className="text-white font-medium">Process-first mindset.</span> I don't just automate tasks — I analyze the entire workflow, eliminate redundant steps, then build tools that fit how people actually work. Every template I build starts with observing the user's pain points.</p>
-            <p><span className="text-white font-medium">Documentation-obsessed.</span> 48 version releases, each with SOPs, training records, and Quality checklists. Code without documentation is technical debt. My template system is designed to survive me.</p>
+            <p><span className="text-white font-medium">Documentation-obsessed.</span> 50+ version releases, each with SOPs, training records, and Quality checklists. Code without documentation is technical debt. My template system is designed to survive me.</p>
             <p><span className="text-white font-medium">Cross-department connector.</span> Serving 6 departments taught me to translate between business needs and technical solutions. I speak Finance, Purchasing, Lab, and IT fluently.</p>
             <p><span className="text-white font-medium">Measured output.</span> I track everything: lines of code, hours invested, version releases, time saved. If I can't measure the impact, I can't improve it.</p>
           </div>
@@ -156,7 +156,7 @@ const philosophy = [
   { icon: '📋', title: 'Document Everything', desc: 'Code without documentation is a liability. Every template has SOPs, version history, and training records.' },
   { icon: '📊', title: 'Measure to Improve', desc: 'Track hours, lines of code, time saved, error rates. Data makes invisible wins visible and justifies further investment.' },
   { icon: '👥', title: 'Build for Humans', desc: 'Tools that look great in demos but confuse users are failures. Observe workflows, design for the real user, not the ideal one.' },
-  { icon: '🔄', title: 'Iterate Relentlessly', desc: '48 version releases in 2 years. The first version is never right — ship it, watch it, improve it. Repeat.' },
+  { icon: '🔄', title: 'Iterate Relentlessly', desc: '50+ version releases in 2 years. The first version is never right — ship it, watch it, improve it. Repeat.' },
   { icon: '🎯', title: 'Value Over Technology', desc: 'No tool is chosen for the tool itself. Every technology decision answers: does this create measurable value for the business?' },
 ];
 
@@ -165,8 +165,8 @@ const stats = [
   { value: '100+', label: 'Templates' },
   { value: '20K', label: 'Lines of Code' },
   { value: '6', label: 'Departments Served' },
-  { value: '48+', label: 'Releases' },
-  { value: '4,100+', label: 'VBA Hours' },
+  { value: '50+', label: 'Releases' },
+  { value: '4,000+', label: 'VBA Hours' },
   { value: '20→3min', label: 'Daily Ops Saved' },
   { value: '1', label: 'Team Managed' },
 ];
