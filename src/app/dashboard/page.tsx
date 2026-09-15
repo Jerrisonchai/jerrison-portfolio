@@ -319,14 +319,14 @@ const tableData = [
 const yearHighlights = {
   '2024': [
     { label: 'Total Hours', value: '1,600' },
-    { label: 'Templates Built', value: '686' },
+    { label: 'Templates Built', value: '100+' },
     { label: 'Releases', value: '24' },
     { label: 'Departments', value: 'Finance, Purchasing, E-com' },
     { label: 'Key Build', value: 'Supplier Comparison System' },
   ],
   '2025': [
     { label: 'Total Hours', value: '1,748' },
-    { label: 'Templates Built', value: '466+' },
+    { label: 'Templates Built', value: '100+' },
     { label: 'Releases', value: '16' },
     { label: 'Departments', value: '+ INV Team' },
     { label: 'Key Build', value: 'HTML Reporting & BAT/VBS' },
