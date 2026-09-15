@@ -281,7 +281,7 @@ const projects = [
     tags: ['Next.js', 'VBA', 'Templates', 'Landing'],
     url: 'https://exceljerr-landing.vercel.app',
     summary: 'VBA and Excel education landing page — product showcase for business professionals learning Excel automation.',
-    problem: '700+ VBA templates and years of teaching knowledge had no public home. Needed a landing page to showcase courses and products.',
+    problem: '100+ VBA templates and years of teaching knowledge had no public home. Needed a landing page to showcase courses and products.',
     solution: 'Built Next.js landing page with product cards, course listings, and professional design. Deployed to Vercel with custom subdomain.',
     result: 'Live landing page at excellejerr-landing.vercel.app. Products and courses showcased. Ready for content population when teaching materials are finalized.',
     tech: ['Next.js', 'React', 'Tailwind v4', 'framer-motion', 'Vercel'],
