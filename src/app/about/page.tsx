@@ -53,10 +53,52 @@ export default function AboutPage() {
               Over the next decade, I built <span className="text-white">100+ templates</span> across six departments — Finance, Purchasing, E-commerce, Inventory, Lab Services, and Operations. I translated departmental chaos into structured workflows, non-standardized supplier files into comparable data, and multi-step daily tasks into one-click operations.
             </p>
             <p>
-              The peak of this journey is the <span className="text-accent font-medium">JARVIS Dashboard</span> — a VBS-PS1-BAT-HTML system that reduced daily INV operations from 20 minutes to 3. It's not just code; it's the culmination of 12 years of understanding how people work, where processes break, and how to bridge the gap with technology.
+              The peak of this journey is the <span className="text-accent font-medium">JARVIS Dashboard</span> — a comprehensive web-driven automation ecosystem engineered to orchestrate, audit, and streamline complex daily inventory reporting tasks.
             </p>
             <p>
-              In 2024, I joined <span className="text-white">Shuei Trading Sdn Bhd</span> as a VBA Business Analyst — bringing everything I built at DNA Labs into a new industry. Here I built the <span className="text-accent font-medium">JARVIS Dashboard</span> (VBS-PS1-BAT-HTML), a Supplier Comparison System, and e-commerce reporting for 5 platforms — all while maintaining 100+ templates and completing 48 version releases across 3,348 VBA hours.
+              Built on a hybrid architecture of PowerShell, VBScript, and Batch scripting, the system modernizes legacy Excel VBA workflows by shifting them into a high-speed, "headless" execution environment. The platform features a custom HTML/JavaScript local web dashboard that serves as a centralized command center, enabling single-click execution of automated AM/PM routines with live console telemetry.
+            </p>
+            <p>
+              Key technical innovations include a dynamic JSON-injected audit engine for UAT/PROD environment reconciliation, an automated global version-control system, and a strict ISO-compliant date synchronization pipeline that eliminates regional formatting bugs. Ultimately, JARVIS transforms decentralized manual processes into a highly observable, resilient system that significantly reduces operational overhead and ensures strict data integrity.
+            </p>
+            <p>
+              Alongside JARVIS, I engineered <span className="text-accent font-medium">PO_Sentry</span> — an autonomous, event-driven ecosystem that ingests, transforms, and synchronizes daily Purchase Order workflows without human intervention. Triggered by an asynchronous Outlook VBA SyncEnd listener, the system orchestrates a multi-phase pipeline using a Batch and PowerShell monitor to safely route raw email attachments and regex-generated text triggers.
+            </p>
+            <p>
+              Data transformation and validation execute via headless VBScript Excel instances (COM objects) — zero UI interruption, strict error-handling, read-only failsafes, and automated memory cleanup. To maintain master database integrity, the pipeline employs a custom "upsert" algorithm with bottom-up anchor-matching and dual-type failsafe searches, flawlessly appending or overwriting rolling daily records while preserving native conditional formatting.
+            </p>
+            <div className="card">
+              <h3 className="text-white font-semibold text-sm mb-3">PO_Sentry — Core Technologies</h3>
+              <div className="grid sm:grid-cols-3 gap-4 text-xs">
+                <div>
+                  <p className="text-zinc-500 uppercase tracking-wider font-mono text-[10px] mb-2">Languages</p>
+                  <ul className="space-y-1 text-zinc-400">
+                    <li>VBScript</li>
+                    <li>VBA</li>
+                    <li>Windows Batch</li>
+                    <li>PowerShell CLI</li>
+                  </ul>
+                </div>
+                <div>
+                  <p className="text-zinc-500 uppercase tracking-wider font-mono text-[10px] mb-2">Architecture</p>
+                  <ul className="space-y-1 text-zinc-400">
+                    <li>Event-driven architecture</li>
+                    <li>Headless automation</li>
+                    <li>Multi-phase pipeline orchestration</li>
+                  </ul>
+                </div>
+                <div>
+                  <p className="text-zinc-500 uppercase tracking-wider font-mono text-[10px] mb-2">Data Handling</p>
+                  <ul className="space-y-1 text-zinc-400">
+                    <li>Regex text parsing</li>
+                    <li>Upsert (Update/Insert) logic</li>
+                    <li>Automated COM memory management</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+            <p>
+              In 2024, I joined <span className="text-white">Shuei Trading Sdn Bhd</span> as a VBA Business Analyst — bringing everything I built at DNA Labs into a new industry. Here I built the <span className="text-accent font-medium">JARVIS Dashboard</span> (VBS-PS1-BAT-HTML), a Supplier Comparison System, and e-commerce reporting for 5 platforms — all while maintaining 100+ templates and completing 50+ version releases across 3,000+ VBA hours.
             </p>
           </div>
         </motion.section>
