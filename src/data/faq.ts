@@ -14,7 +14,7 @@ export const faqData: FaqEntry[] = [
   // ═══════════════════════════════════════════
   {
     q: ['Who are you?', 'Who is Jerrison Chai?', 'Tell me about yourself', 'Introduce yourself', 'What should I know about you?'],
-    a: "I'm Jerrison Chai — VBA wizard, spreadsheet whisperer, and the guy who turned 20-minute daily ops into a 3-minute one-click magic trick. 12 years in the trenches: from lab coats to automation bots. Based in Kuala Lumpur, fueled by curiosity, and on a mission to FIRE in 5 years while sharing everything I learn. 🏴‍☠️\n\nCurrently at Shuei Trading building systems that make people say \"wait, that's automatic now?!\"",
+    a: "I'm Jerrison Chai — VBA wizard, spreadsheet whisperer, and the guy who turned 20-minute daily ops into a 3-minute one-click magic trick. 12 years in the trenches: from lab coats to automation bots. Based in Kuala Lumpur, fueled by curiosity, and on a mission to share good quality education with the world. 🏴‍☠️\n\nCurrently at Shuei Trading building systems that make people say \"wait, that's automatic now?!\"",
     k: ['who', 'jerrison', 'about', 'introduce', 'yourself', 'tell me', 'know about'],
   },
   {
@@ -43,12 +43,12 @@ export const faqData: FaqEntry[] = [
   // ═══════════════════════════════════════════
   {
     q: ['What experience do you have?', 'Tell me about your experience', "What's your background?", 'What have you done?', 'Walk me through your resume'],
-    a: "12 years, 2 companies, 1 obsession with making computers do the boring stuff. 💼\n\n• 2014-2023: DNA Labs — Lab Executive → Assistant Manager → VBA Developer. Built COVID-19 sample tracking (150K samples!), led LIS projects, discovered VBA and never looked back.\n• 2024-Present: Shuei Trading — VBA Business Analyst. Built JARVIS Dashboard, Supplier Comparison System, e-commerce reporting for 5 platforms. 48 releases, 727+ templates, 695K lines of code.\n\nSide quest: 12+ web/AI projects built with OpenClaw. I collect skills like Pokémon.",
+    a: "12 years, 2 companies, 1 obsession with making computers do the boring stuff. 💼\n\n• 2014-2023: DNA Labs — Lab Executive → Assistant Manager → VBA Developer. Built COVID-19 sample tracking (150K samples!), led LIS projects, discovered VBA and never looked back.\n• 2024-Present: Shuei Trading — VBA Business Analyst. Built JARVIS Dashboard, Supplier Comparison System, e-commerce reporting for 5 platforms. 48 releases, 100+ templates, 20K lines of code.\n\nSide quest: 12+ web/AI projects built with OpenClaw. I collect skills like Pokémon.",
     k: ['experience', 'background', 'resume', 'history', 'career', 'done', 'walk through'],
   },
   {
     q: ['What do you do for work?', "What's your job?", 'What is your current role?', 'What are you working on now?'],
-    a: "I'm a VBA Business Analyst at Shuei Trading — which is a fancy way of saying \"I build robots that do spreadsheet work so humans don't have to.\" 🤖\n\nMy day: automate finance processes, build supplier comparison tools, generate e-commerce reports for Lazada/Shopee/Zalora/Qoo10/eBay, maintain 727+ templates, and occasionally blow people's minds with what Excel can actually do. 80%+ of my time is hands-on VBA development. The other 20% is explaining why automation isn't magic (it's just really good VBS-PS1-BAT-HTML pipelines).",
+    a: "I'm a VBA Business Analyst at Shuei Trading — which is a fancy way of saying \"I build robots that do spreadsheet work so humans don't have to.\" 🤖\n\nMy day: automate finance processes, build supplier comparison tools, generate e-commerce reports for Lazada/Shopee/Zalora/Qoo10/eBay, maintain 100+ templates, and occasionally blow people's minds with what Excel can actually do. 80%+ of my time is hands-on VBA development. The other 20% is explaining why automation isn't magic (it's just really good VBS-PS1-BAT-HTML pipelines).",
     k: ['work', 'job', 'role', 'current', 'do', 'position', 'working on'],
   },
   {
@@ -77,8 +77,8 @@ export const faqData: FaqEntry[] = [
   },
   {
     q: ['How many VBA templates have you built?', 'How many templates?', 'What have you built?', 'How much VBA have you written?'],
-    a: '727+ active templates. 695,000+ lines of VBA code. 48 version releases. 📊\n\nIf you printed all my code on paper, it would stack about 14 meters high. But paper is for people who haven\'t discovered automation yet. Every template has version control, SOPs, and quality checklists — because code without documentation is just a mystery waiting to happen.',
-    k: ['template', 'templates', 'how many', 'build', 'built', 'written', 'count', 'number', '727', '695'],
+    a: '100+ active templates. 20,000+ lines of VBA code. 48 version releases. 📊\n\nEvery template has version control, SOPs, and quality checklists — because code without documentation is just a mystery waiting to happen.',
+    k: ['template', 'templates', 'how many', 'build', 'built', 'written', 'count', 'number', '100+', '20k'],
   },
   {
     q: ['How many hours of VBA have you done?', 'VBA hours?', 'How much time on VBA?', 'Total VBA time?'],
@@ -87,7 +87,7 @@ export const faqData: FaqEntry[] = [
   },
   {
     q: ['What automation tools do you use?', 'What technologies do you use for automation?', 'Tech stack for VBA?', 'What software do you use?'],
-    a: "My automation Swiss Army knife: 🔧\n• VBA (Excel) — the main weapon, 727+ templates\n• VBScript — file system magic, OneDrive orchestration\n• PowerShell — system-level automation, task scheduling\n• BAT — quick and dirty scripts that just work\n• HTML/CSS — dashboards that don't look like 1998\n• Python (Puppeteer/Playwright) — for when VBA needs web-scraping backup\n• Outlook COM automation — emails that write themselves\n\nIf Microsoft Office is the canvas, this stack is the paint, brushes, and a small army of robot painters.",
+    a: "My automation Swiss Army knife: 🔧\n• VBA (Excel) — the main weapon, 100+ templates\n• VBScript — file system magic, OneDrive orchestration\n• PowerShell — system-level automation, task scheduling\n• BAT — quick and dirty scripts that just work\n• HTML/CSS — dashboards that don't look like 1998\n• Python (Puppeteer/Playwright) — for when VBA needs web-scraping backup\n• Outlook COM automation — emails that write themselves\n\nIf Microsoft Office is the canvas, this stack is the paint, brushes, and a small army of robot painters.",
     k: ['tool', 'tools', 'tech', 'technology', 'stack', 'software', 'vbs', 'powershell', 'bat', 'html', 'python'],
   },
 
@@ -130,8 +130,8 @@ export const faqData: FaqEntry[] = [
   },
   {
     q: ['Where do you see yourself in 5 years?', 'What are your career goals?', 'Future plans?', 'What do you want to achieve?', '5 year plan?'],
-    a: "FIRE. Financial Independence, Retire Early. 🔥\n\nIn 5 years, I want to be financially free — not from work (I love building), but from the NEED to work. Multiple income streams: trading, education platform (Exceljerr), web services, lofi music, and creative projects.\n\nCareer-wise: I want to be known as the person who demystifies automation and makes it accessible. Teaching Excel/VBA through my education platform. Building tools that multiply people's output. Sharing good quality education to the world.\n\nAlso: I want at least one person to say \"this spreadsheet changed my life.\" That's the dream. The lofi album would be nice too. 🎵",
-    k: ['5 years', 'future', 'goal', 'career goal', 'plan', 'achieve', 'ambition', 'fire', 'retire'],
+    a: "Building my dream life through multiple income streams — trading, education platform (Exceljerr), web services, and creative projects. 🌟\n\nCareer-wise: I want to be known as the person who demystifies automation and makes it accessible. Teaching Excel/VBA through my education platform. Building tools that multiply people's output. Sharing good quality education to the world.\n\nAlso: I want at least one person to say \"this spreadsheet changed my life.\" That's the dream. The lofi album would be nice too. 🎵",
+    k: ['5 years', 'future', 'goal', 'career goal', 'plan', 'achieve', 'ambition'],
   },
   {
     q: ['How do you handle pressure?', 'How do you work under stress?', 'Are you good under pressure?', 'How do you handle deadlines?'],
@@ -155,7 +155,7 @@ export const faqData: FaqEntry[] = [
   },
   {
     q: ['What motivates you?', 'What drives you?', 'Why do you do this work?', 'What gets you out of bed?'],
-    a: "Two things: (1) eliminating busywork from the world, and (2) proving that a self-taught developer with a lab background can build systems that rival CS-degree professionals. 💥\n\nEvery time I reduce a 2-day task to 3 hours, I feel like a wizard who just bent reality. That feeling is addictive.\n\nAlso: I want to reach FIRE not by cutting expenses but by building value. Trading, teaching, creating — multiple income streams fueled by automation. The idea that my systems can earn money while I sleep? That's the dream.\n\nMy motto: \"Share Good Quality Education to the World.\" I believe knowledge should be accessible. My Exceljerr platform, my open-source repos, and even this chatbot are part of that mission.",
+    a: "Two things: (1) eliminating busywork from the world, and (2) proving that a self-taught developer with a lab background can build systems that rival CS-degree professionals. 💥\n\nEvery time I reduce a 2-day task to 3 hours, I feel like a wizard who just bent reality. That feeling is addictive.\n\nI believe in building value through multiple income streams — trading, teaching, creating — all fueled by automation. The idea that my systems can earn money while I sleep? That's the dream.\n\nMy motto: \"Share Good Quality Education to the World.\" I believe knowledge should be accessible. My Exceljerr platform, my open-source repos, and even this chatbot are part of that mission.",
     k: ['motivate', 'motivation', 'drive', 'passion', 'why', 'purpose', 'mission', 'reason'],
   },
   {
@@ -174,7 +174,7 @@ export const faqData: FaqEntry[] = [
   // ═══════════════════════════════════════════
   {
     q: ['What programming languages do you know?', 'What languages do you code in?', 'Tech stack?', 'What can you code?'],
-    a: "My language buffet: 🍽️\n\n• VBA — Expert. 727+ templates. My daily driver. If Excel were a kingdom, I'd have the keys.\n• TypeScript/JavaScript — Expert. Next.js, React, Node.js. Built 12+ projects.\n• Python — Advanced. Pandas, web scraping, AI tools. The Swiss Army knife.\n• SQL — Proficient. MySQL, PostgreSQL. Data doesn't analyze itself.\n• PowerShell/BAT/VBS — Proficient. System automation, glue code.\n• HTML/CSS — Proficient. Dashboards, web apps, pretty reports.\n\nI don't just know these languages — I've SHIPPED projects in all of them. Code that runs in production, not just tutorial files. 💪",
+    a: "My language buffet: 🍽️\n\n• VBA — Expert. 100+ templates. My daily driver. If Excel were a kingdom, I'd have the keys.\n• TypeScript/JavaScript — Expert. Next.js, React, Node.js. Built 12+ projects.\n• Python — Advanced. Pandas, web scraping, AI tools. The Swiss Army knife.\n• SQL — Proficient. MySQL, PostgreSQL. Data doesn't analyze itself.\n• PowerShell/BAT/VBS — Proficient. System automation, glue code.\n• HTML/CSS — Proficient. Dashboards, web apps, pretty reports.\n\nI don't just know these languages — I've SHIPPED projects in all of them. Code that runs in production, not just tutorial files. 💪",
     k: ['language', 'languages', 'code', 'coding', 'programming', 'stack', 'typescript', 'javascript', 'python', 'sql'],
   },
   {

@@ -33,10 +33,10 @@ export default function ProjectsPage() {
       <Nav />
       <main className="pt-24 pb-20 px-6 max-w-5xl mx-auto">
         <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5 }}>
-          <p className="section-label mb-2">Side Hustles · Built With OpenClaw AI</p>
+          <p className="section-label mb-2">Selected Work · Data, Automation & Development</p>
           <h1 className="text-4xl md:text-5xl font-extrabold text-white mb-2 tracking-tight">Projects</h1>
           <p className="text-zinc-500 text-sm mb-10">
-            12 side projects built outside work hours — an AI-assisted deep dive into automation, web development, and trading systems. Every project designed, architected, and deployed with OpenClaw as the AI co-pilot.
+            Selected projects across data analysis, automation, and full-stack development — from an automated trading system and real-time monitoring dashboard to data pipelines and web applications.
           </p>
         </motion.div>
 
@@ -179,16 +179,16 @@ const projects = [
     tech: ['Node.js', 'Python 3.14', 'Yahoo Direct API', 'Stooq', 'Ollama', 'Telegram Bot', 'Cron', 'Task Scheduler'],
   },
   {
-    icon: '🏛',
-    name: 'Gym History Book',
-    cat: 'web',
-    tags: ['Next.js', 'TypeScript', 'framer-motion', 'Bilingual'],
-    url: 'https://web-eight-pied-64.vercel.app',
-    summary: 'Bilingual documentary website for the SGM morning exercise group — 16 routes, 7 chapters, 46 values, music player, dark/light mode.',
-    problem: 'The group had decades of oral history, photos, and values with no digital home. Needed a bilingual (EN/ZH) web experience accessible on mobile.',
-    solution: 'Built Next.js site with static content loading, language context, bottom nav for mobile, dark/light theme toggle, and music player with 3 spirit songs. 101 QC checks passed.',
-    result: '16 fully bilingual pages. 7 core chapters + castells interlude. 46 values documented. 19 illustrations. 94% QC pass rate on first audit.',
-    tech: ['Next.js 16', 'TypeScript', 'framer-motion', 'Tailwind v4', 'Markdown', 'Vercel'],
+    icon: '📡',
+    name: 'Mission Control Dashboard',
+    cat: 'ai',
+    tags: ['HTML', 'CSS', '11 APIs', 'Real-time'],
+    summary: 'Real-time monitoring dashboard for the OpenClaw AI ecosystem — glassmorphism design, token cost tracking, cron monitoring.',
+    problem: 'No visibility into the OpenClaw AI system health. 18 cron jobs, 7 agents, multiple game servers — needed a central monitoring dashboard.',
+    solution: 'Built Mission Control at port 18790 with 11 API endpoints. Real-time data polling. Glassmorphism cards with IntersectionObserver reveal animations. Token cost tracking with historical data.',
+    result: 'System health visible at a glance. 11 API endpoints: system, agents, tasks, cron, activity, memory, signals, tokens, skills, workspace, WAL. 30s stale detection with live pulse indicator.',
+    tech: ['HTML5', 'CSS3', 'JavaScript', 'Node.js', 'Express', 'Puppeteer'],
+    url: null,
   },
   {
     icon: '📰',
@@ -203,39 +203,15 @@ const projects = [
     url: null,
   },
   {
-    icon: '🏪',
-    name: 'UndisputedComics (金牌漫画)',
-    cat: 'web',
-    tags: ['Vanilla JS', 'Supabase', 'E-commerce', 'Admin'],
-    summary: 'Complete Chinese comic bookstore — product catalog, cart, checkout, admin dashboard, and 12-slide investor pitch.',
-    problem: 'Chinese comic book collectors needed an online storefront with Chinese-language support, inventory management, and order tracking — built entirely with vanilla JS.',
-    solution: 'Built from scratch: product listing with search, favorites, cart, checkout flow, user auth, admin dashboard (products, orders, media, notifications, settings). 12-slide Apple-style PPT for investors.',
-    result: '40+ JS modules across admin and frontend. Supabase PostgreSQL backend. 12-slide investor presentation ready. Full e-commerce architecture without frameworks.',
-    tech: ['Vanilla JS', 'Supabase', 'PostgreSQL', 'CSS Modules', 'SVG', 'HTML5'],
-    url: null,
-  },
-  {
-    icon: '🎮',
-    name: 'Game Hub (14 Games)',
-    cat: 'web',
-    tags: ['Vanilla JS', 'PWA', 'Capacitor APK', 'Offline'],
-    summary: '14 web games — Klotski, Nail Gallery, Layer Merge, PixelCraft, and more. PWA with offline support and Android APK builds.',
-    problem: 'Needed a unified game platform serving multiple HTML5 games with offline support and Android APK capability — from a single codebase.',
-    solution: 'Built unified game hub at port 8799. Each game is a standalone PWA with service worker. Capacitor pipeline generates APK from web code. Unified serve_all_games.js manages all 14 game servers.',
-    result: '14 games live. Service worker: network-first for HTML, cache-first for assets. APK generation pipeline functional. Auto-recovery on reboot via startup-recovery.ps1.',
-    tech: ['Vanilla JS', 'PWA', 'Service Worker', 'Capacitor', 'Android APK', 'Node.js'],
-    url: null,
-  },
-  {
-    icon: '📡',
-    name: 'Mission Control Dashboard',
+    icon: '🔄',
+    name: 'System Evolution Agent',
     cat: 'ai',
-    tags: ['HTML', 'CSS', '11 APIs', 'Real-time'],
-    summary: 'Real-time monitoring dashboard for the OpenClaw AI ecosystem — glassmorphism design, token cost tracking, cron monitoring.',
-    problem: 'No visibility into the OpenClaw AI system health. 18 cron jobs, 7 agents, multiple game servers — needed a central monitoring dashboard.',
-    solution: 'Built Mission Control at port 18790 with 11 API endpoints. Real-time data polling. Glassmorphism cards with IntersectionObserver reveal animations. Token cost tracking with historical data.',
-    result: 'System health visible at a glance. 11 API endpoints: system, agents, tasks, cron, activity, memory, signals, tokens, skills, workspace, WAL. 30s stale detection with live pulse indicator.',
-    tech: ['HTML5', 'CSS3', 'JavaScript', 'Node.js', 'Express', 'Puppeteer'],
+    tags: ['2AM Cron', 'GitHub Search', 'Auto-Install'],
+    summary: 'Autonomous agent that scans projects, audits skills, searches GitHub, and installs tools — running daily at 2AM.',
+    problem: 'The AI ecosystem needs constant improvement but manual research is time-consuming. Needed an autonomous system that finds and installs relevant tools.',
+    solution: 'Built Python-based evolution agent. Scans 7 prioritized projects, audits all installed skills (SKILL.md + dir name), searches GitHub (50MB filter), installs up to 2 tools/day matching project gaps. Stale clone cleanup.',
+    result: 'Fully autonomous improvement loop. Tiered acceptance: SKILL.md > README+package.json > README only. Daily evolution without human intervention.',
+    tech: ['Python', 'GitHub API', 'Cron', 'Git', 'npm'],
     url: null,
   },
   {
@@ -260,6 +236,42 @@ const projects = [
     solution: 'Built Python-based newsletter generator running at midnight. 9 topics weighted by priority (Trading Psych=5, FIRE=4, etc.). 3 deep-dive sections + bonus card + 4-task execution list. Professional HTML email with dark gradient header.',
     result: 'Daily newsletter delivered at midnight. Content saved to knowledge/learn-YYYY-MM-DD.md for future reference. Full HTML email with responsive design across mobile and desktop.',
     tech: ['Python', 'Gmail SMTP', 'Cron', 'HTML Email', 'Markdown'],
+    url: null,
+  },
+  {
+    icon: '🏛',
+    name: 'Gym History Book',
+    cat: 'web',
+    tags: ['Next.js', 'TypeScript', 'framer-motion', 'Bilingual'],
+    url: 'https://web-eight-pied-64.vercel.app',
+    summary: 'Bilingual documentary website for the SGM morning exercise group — 16 routes, 7 chapters, 46 values, music player, dark/light mode.',
+    problem: 'The group had decades of oral history, photos, and values with no digital home. Needed a bilingual (EN/ZH) web experience accessible on mobile.',
+    solution: 'Built Next.js site with static content loading, language context, bottom nav for mobile, dark/light theme toggle, and music player with 3 spirit songs. 101 QC checks passed.',
+    result: '16 fully bilingual pages. 7 core chapters + castells interlude. 46 values documented. 19 illustrations. 94% QC pass rate on first audit.',
+    tech: ['Next.js 16', 'TypeScript', 'framer-motion', 'Tailwind v4', 'Markdown', 'Vercel'],
+  },
+  {
+    icon: '🏪',
+    name: 'UndisputedComics (金牌漫画)',
+    cat: 'web',
+    tags: ['Vanilla JS', 'Supabase', 'E-commerce', 'Admin'],
+    summary: 'Complete Chinese comic bookstore — product catalog, cart, checkout, admin dashboard, and 12-slide investor pitch.',
+    problem: 'Chinese comic book collectors needed an online storefront with Chinese-language support, inventory management, and order tracking — built entirely with vanilla JS.',
+    solution: 'Built from scratch: product listing with search, favorites, cart, checkout flow, user auth, admin dashboard (products, orders, media, notifications, settings). 12-slide Apple-style PPT for investors.',
+    result: '40+ JS modules across admin and frontend. Supabase PostgreSQL backend. 12-slide investor presentation ready. Full e-commerce architecture without frameworks.',
+    tech: ['Vanilla JS', 'Supabase', 'PostgreSQL', 'CSS Modules', 'SVG', 'HTML5'],
+    url: null,
+  },
+  {
+    icon: '🎮',
+    name: 'Game Hub (14 Games)',
+    cat: 'web',
+    tags: ['Vanilla JS', 'PWA', 'Capacitor APK', 'Offline'],
+    summary: '14 web games — Klotski, Nail Gallery, Layer Merge, PixelCraft, and more. PWA with offline support and Android APK builds.',
+    problem: 'Needed a unified game platform serving multiple HTML5 games with offline support and Android APK capability — from a single codebase.',
+    solution: 'Built unified game hub at port 8799. Each game is a standalone PWA with service worker. Capacitor pipeline generates APK from web code. Unified serve_all_games.js manages all 14 game servers.',
+    result: '14 games live. Service worker: network-first for HTML, cache-first for assets. APK generation pipeline functional. Auto-recovery on reboot via startup-recovery.ps1.',
+    tech: ['Vanilla JS', 'PWA', 'Service Worker', 'Capacitor', 'Android APK', 'Node.js'],
     url: null,
   },
   {
@@ -297,17 +309,5 @@ const projects = [
     solution: 'Unified landing page connecting all brain-training products. Clean product cards with pricing and descriptions.',
     result: 'Live at lebrain-landing.vercel.app. Games linked from the /play page. Ready to scale with additional products.',
     tech: ['Next.js', 'React', 'Tailwind v4', 'framer-motion', 'Vercel'],
-  },
-  {
-    icon: '🔄',
-    name: 'System Evolution Agent',
-    cat: 'ai',
-    tags: ['2AM Cron', 'GitHub Search', 'Auto-Install'],
-    summary: 'Autonomous agent that scans projects, audits skills, searches GitHub, and installs tools — running daily at 2AM.',
-    problem: 'The AI ecosystem needs constant improvement but manual research is time-consuming. Needed an autonomous system that finds and installs relevant tools.',
-    solution: 'Built Python-based evolution agent. Scans 7 prioritized projects, audits all installed skills (SKILL.md + dir name), searches GitHub (50MB filter), installs up to 2 tools/day matching project gaps. Stale clone cleanup.',
-    result: 'Fully autonomous improvement loop. Tiered acceptance: SKILL.md > README+package.json > README only. Daily evolution without human intervention.',
-    tech: ['Python', 'GitHub API', 'Cron', 'Git', 'npm'],
-    url: null,
-  },
+  }
 ];

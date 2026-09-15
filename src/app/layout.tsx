@@ -16,7 +16,7 @@ export const metadata: Metadata = {
     default: 'Jerrison Chai — VBA Automation Architect & Full-Stack Developer',
     template: '%s — Jerrison Chai',
   },
-  description: '12 years evolving from lab technician to multi-department automation lead. 727+ VBA templates, 695K lines of code, JARVIS Dashboard. 48 releases, 3,348 VBA hours. Kuala Lumpur, Malaysia.',
+  description: '12 years evolving from lab technician to multi-department automation lead. 100+ VBA templates, 20K lines of code, JARVIS Dashboard. 48 releases, 3,348 VBA hours. Kuala Lumpur, Malaysia.',
   keywords: ['VBA', 'Excel Automation', 'Business Analyst', 'Web Developer', 'Next.js', 'TypeScript', 'Python', 'Process Improvement', 'Kuala Lumpur', 'Full-Stack Developer'],
   authors: [{ name: 'Jerrison Chai' }],
   creator: 'Jerrison Chai',
@@ -35,7 +35,7 @@ export const metadata: Metadata = {
     siteName: 'Jerrison Chai — Portfolio',
     url: baseUrl,
     title: 'Jerrison Chai — VBA Automation Architect & Full-Stack Developer',
-    description: '12 years in VBA automation. 727+ templates, 695K LoC, 48 releases. JARVIS Dashboard builder.',
+    description: '12 years in VBA automation. 100+ templates, 20K LoC, 48 releases. JARVIS Dashboard builder.',
     images: [{ url: ogImage, width: 1200, height: 630, alt: 'Jerrison Chai Portfolio' }],
   },
   twitter: {
@@ -47,6 +47,7 @@ export const metadata: Metadata = {
 };
 
 import { ChatBot } from '@/components/chat-bot';
+import { Analytics } from '@vercel/analytics/react';
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
@@ -69,7 +70,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               '@type': 'Person',
               name: 'Jerrison Chai',
               jobTitle: 'VBA Business Analyst & Automation Architect',
-              description: '12 years in VBA automation, process improvement, and full-stack development. 727+ templates, 695K lines of code, JARVIS Dashboard builder.',
+              description: '12 years in VBA automation, process improvement, and full-stack development. 100+ templates, 20K lines of code, JARVIS Dashboard builder.',
               url: 'https://jerrison-portfolio.vercel.app',
               sameAs: [
                 'https://github.com/Jerrisonchai',
@@ -88,6 +89,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <body className="bg-[#0A0A0A] text-[#F5F5F5] antialiased font-sans pb-20 md:pb-0">
         {children}
         <ChatBot />
+        <Analytics />
       </body>
     </html>
   );

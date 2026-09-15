@@ -33,8 +33,8 @@ export function Portfolio() {
             </h1>
             <p className="text-lg md:text-xl text-zinc-400 max-w-2xl mx-auto mb-10 leading-relaxed">
               12 years evolving from lab technician to multi-department automation lead.
-              Built <span className="text-white font-medium">700+ VBA templates</span>,{' '}
-              <span className="text-white font-medium">695K lines of code</span>, and a{' '}
+              Built <span className="text-white font-medium">100+ VBA templates</span>,{' '}
+              <span className="text-white font-medium">20K lines of code</span>, and a{' '}
               <span className="text-white font-medium">JARVIS Dashboard</span> that reduced daily operations from 20 minutes to 3.
             </p>
             <div className="flex justify-center gap-4 flex-wrap">
@@ -197,13 +197,13 @@ export function Portfolio() {
 
 const heroMetrics = [
   { value: 4100, suffix: '+', label: 'VBA Hours' },
-  { value: 700, suffix: '+', label: 'Templates' },
-  { value: 695, suffix: 'K', label: 'LoC' },
+  { value: 100, suffix: '+', label: 'Templates' },
+  { value: 20, suffix: 'K', label: 'LoC' },
   { value: 48, suffix: '+', label: 'Releases' },
 ];
 
 const skills = [
-  { icon: '⚙️', cat: 'VBA & Excel Automation', items: 'Macros, VBS, BAT, PowerShell, JARVIS Dashboard. 700+ templates, process automation, version control, 21CFR compliance.' },
+  { icon: '⚙️', cat: 'VBA & Excel Automation', items: 'Macros, VBS, BAT, PowerShell, JARVIS Dashboard. 100+ templates, process automation, version control, 21CFR compliance.' },
   { icon: '🖥️', cat: 'Web Development', items: 'TypeScript, JavaScript, Next.js, React, Tailwind CSS, framer-motion, HTML/CSS. 5 dynamic product search webpages built.' },
   { icon: '🐍', cat: 'Python & Data', items: 'Pandas, Playwright, web scraping (Puppeteer, aiolimiter), Power Query, PowerBI, Tableau, MySQL.' },
   { icon: '🤖', cat: 'AI & LLM Operations', items: 'OpenClaw agentic workflow, Ollama local models, DeepSeek, ChatGPT. 12+ AI-assisted projects built and deployed.' },
@@ -219,15 +219,15 @@ const experience = [
     era: '2024–Present',
     year: '2024',
     role: 'VBA Business Analyst — Shuei Trading',
-    desc: 'Built JARVIS Dashboard (VBS-PS1-BAT-HTML): one-click automation reducing daily operations from 20 minutes to 3. Automated email drafting (OneDrive → VBS → Outlook) and PO Approval WatchFolder. Led INV team with 727+ active templates, 695K lines of code. Built Supplier Comparison system handling 100+ non-standardized supplier files. Developed Lazada/Shopee/Zalora/Qoo10/eBay monthly report templates. 48 version releases. Averaged 80%+ VBA time allocation (3,348 hours across 2 years).',
+    desc: 'Built JARVIS Dashboard (VBS-PS1-BAT-HTML): one-click automation reducing daily operations from 20 minutes to 3. Automated email drafting (OneDrive → VBS → Outlook) and PO Approval WatchFolder. Led INV team with 100+ active templates and 20K lines of code. Built Supplier Comparison system handling 100+ non-standardized supplier files. Developed Lazada/Shopee/Zalora/Qoo10/eBay monthly report templates. 48 version releases. Averaged 80%+ VBA time allocation (3,348 hours across 2 years).',
     highlights: ['JARVIS Dashboard', '48 Releases', '20min→3min', '3,348 hrs'],
   },
   {
     era: '2020–2023',
     year: '2020',
     role: 'LIS Project Manager & Marketing Assistant Manager',
-    desc: 'Led Laboratory Information System project: 20 report customizations, 7,570 lines of code. Built 5 dynamic product search webpages (11,000 lines JS). Generated RM26K revenue from Chinese digital marketing campaign. Managed 150,000 COVID samples with live-forecast Excel system. Reduced Customer Care workload by 50% via VBA automation.',
-    highlights: ['RM26K Revenue', '150K Samples', 'LIS Project', '11K LoC JS'],
+    desc: 'Led Laboratory Information System project: 20 report customizations, 7,570 lines of code. Built 5 dynamic product search webpages (11,000 lines JS). Ran targeted Chinese digital marketing campaign. Managed 150,000 COVID samples with live-forecast Excel system. Reduced Customer Care workload by 50% via VBA automation.',
+    highlights: ['150K Samples', 'LIS Project', '11K LoC JS', '50% Workload'],
   },
   {
     era: '2016–2019',
@@ -249,10 +249,9 @@ const achievements = [
   { metric: '20min → 3min', title: 'Daily Operations Automation', desc: 'Built JARVIS Dashboard (VBS-PS1-BAT-HTML) transforming multi-step daily tasks into one-click execution for the INV team.' },
   { metric: '50%', title: 'Workload Reduction', desc: 'Customer Care & Lab Service reporting automated with 3,300+ lines of VBA, integrating LIS and shared server.' },
   { metric: '2 days → 3 hrs', title: 'KPI Report Automation', desc: 'Replaced manual Manager KPI reporting with Excel templates, saving 13+ hours per report cycle.' },
-  { metric: 'RM26,000', title: 'Digital Marketing Revenue', desc: '6-month targeted Chinese campaign. Translated assets, measured converted clicks and views.' },
   { metric: '150,000', title: 'COVID Samples Managed', desc: 'Built live-forecast system regulating lab workload, setting cut-offs, and providing real-time Excel lists to Sales.' },
-  { metric: '700+', title: 'VBA Templates Built', desc: 'Active templates maintained across 6 departments: Finance, Purchasing, E-commerce, Inventory, Lab, and Operations.' },
-  { metric: '695K', title: 'Lines of VBA Code', desc: 'Accumulated in active production as of 2026. All code version-controlled with documented release protocol.' },
+  { metric: '100+', title: 'VBA Templates Built', desc: 'Active templates maintained across 6 departments: Finance, Purchasing, E-commerce, Inventory, Lab, and Operations.' },
+  { metric: '20K', title: 'Lines of VBA Code', desc: 'Accumulated in active production as of 2026. All code version-controlled with documented release protocol.' },
   { metric: '48+', title: 'Version Releases', desc: 'Formal numbered releases with SOPs, training documentation, and Quality assurance checklists since 2024.' },
 ];
 
@@ -269,7 +268,7 @@ const projects = [
     desc: '14 web games including Klotski, Nail Gallery, Layer Merge. PWA with offline support, APK builds.' },
   { icon: '📡', name: 'Mission Control Dashboard', tags: 'HTML · CSS · 11 API Endpoints', url: null,
     desc: 'Real-time monitoring: glassmorphism design, token cost tracking, cron monitoring, self-healing.' },
-  { icon: '🧠', name: 'OpenClaw AI Automation', tags: '18 Cron Jobs · Telegram · Self-healing', url: null,
+  { icon: '🧠', name: 'OpenClaw AI Automation', tags: '18 Cron Jobs · Telegram · Self-healing', url: 'https://luffy-link.vercel.app',
     desc: 'Autonomous AI system: 18 scheduled jobs, 9 Telegram commands, Tier 1+2 sentry protocol.' },
   { icon: '🌱', name: 'Personal Growth Newsletter', tags: 'Python · AI · HTML Email', url: null,
     desc: 'Daily personal development newsletter: 9 topics, 3 deep-dives, professional HTML email design.' },
