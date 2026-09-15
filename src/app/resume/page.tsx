@@ -106,7 +106,7 @@ export default function ResumePage() {
                     <p className="text-zinc-400 text-sm">
                       Kuala Lumpur, Malaysia · jerrisonchai@gmail.com · github.com/Jerrisonchai
                     </p>
-                    <p className="text-zinc-500 text-xs mt-1">VBA Automation Architect · Full-Stack Developer</p>
+                    <p className="text-zinc-500 text-xs mt-1">Data Analyst · Systems & Process Optimization</p>
                   </div>
                 )}
 
@@ -249,17 +249,18 @@ function ResumeSection({ title, icon, children }: { title: string; icon: string;
 
 const summary = (
   <p className="text-zinc-400 text-xs leading-relaxed">
-    VBA Automation Architect with 12 years evolving from lab technician to multi-department automation lead.
-    Built 700+ VBA templates across 6 departments, developed the JARVIS Dashboard reducing daily operations from 20
-    minutes to 3, and accumulated 695K lines of production code. 48 formal version releases with full SOP documentation.
-    Currently a VBA Business Analyst at Shuei Trading, simultaneously building AI-powered side projects with OpenClaw.
+    Data Analyst and systems optimization specialist with 12 years spanning data analysis, Python automation, and
+    advanced Excel. Proficient in Python (pandas, NumPy, web scraping) for building data pipelines and automated
+    analysis, supported by advanced Excel/VBA for reporting. Built the JARVIS Dashboard reducing daily operations
+    from 20 minutes to 3, and automated data workflows across 6 departments. Currently a VBA Business Analyst at
+    Shuei Trading.
   </p>
 );
 
 const skillGroups = [
-  { cat: 'Automation', items: 'VBA (12 yrs), VBS, BAT, PowerShell, Power Query, Task Scheduler, Outlook automation. 700+ templates, 48 releases.' },
+  { cat: 'Python & Data Analysis', items: 'Python, Pandas, NumPy, Playwright/Selenium web scraping, data pipelines, HTML reporting, MySQL (data extraction).' },
+  { cat: 'Advanced Excel & Automation', items: 'Excel (12 yrs), VBA, Pivot tables, Power Query (M), VBS, BAT, PowerShell, Task Scheduler, Outlook automation. 100+ templates, 48 releases.' },
   { cat: 'Web & Frontend', items: 'TypeScript / JavaScript (expert), Next.js, React, Tailwind CSS v4, framer-motion, HTML5, CSS3, Node.js.' },
-  { cat: 'Python & Data', items: 'Pandas, Playwright, web scraping, PowerBI, Tableau, MySQL, data pipelines, HTML reporting.' },
   { cat: 'AI & DevOps', items: 'OpenClaw agentic AI, Ollama local LLMs, DeepSeek API, 12+ AI-built projects, Git, Docker, Vercel, Supabase.' },
   { cat: 'Business', items: 'SOP documentation, 21CFR compliance, requirements gathering, cross-department collaboration, team leadership.' },
 ];
@@ -272,7 +273,7 @@ const experience = [
     bullets: [
       'Built JARVIS Dashboard (VBS-PS1-BAT-HTML) — one-click automation reducing daily operations from 20 minutes to 3.',
       'Automated email drafting pipeline: OneDrive → VBS → Outlook. Implemented PO Approval WatchFolder.',
-      'Led INV team with 727+ active templates, 695K lines of code. Cross-department service: 5 teams.',
+      'Led INV team with 100+ active templates, 20K lines of code. Cross-department service: 5 teams.',
       'Built Supplier Comparison System processing 100+ non-standardized supplier Excel files.',
       'Developed e-commerce monthly reports: Lazada, Shopee, Zalora, Qoo10, eBay. 48 version releases.',
       'Averaged 80%+ VBA time allocation: 3,348 hours across 2 years.',
@@ -285,7 +286,7 @@ const experience = [
     bullets: [
       'First VBA automation: reduced Manager KPI report from 2 days to 3 hours. Reduced Customer Care workload by 50%.',
       'Led LIS project: 20 report customizations, 7,570 lines of code. Built 5 product search webpages (11K LoC JS).',
-      'COVID-19: managed 150,000 samples with live-forecast system. RM26K revenue from Chinese marketing campaign.',
+      'COVID-19: managed 150,000 samples with live-forecast system.',
       'Platform migration (NIPT), ISO documentation, staff training. Promoted from Lab Executive to Assistant Manager.',
     ],
   },
@@ -294,8 +295,8 @@ const experience = [
 const achievements = [
   { metric: '12 yrs / 2 co', title: 'Deep Organizational Impact', desc: 'Evolved through 8 roles across 2 companies — deep institutional knowledge of lab + trading operations.' },
   { metric: '20min → 3min', title: 'JARVIS Dashboard', desc: 'Multi-technology automation system. One-click daily operations for entire INV team.' },
-  { metric: '695K', title: 'Lines of Production Code', desc: 'Accumulated in active VBA templates. All version-controlled with release protocol.' },
-  { metric: '1,879', title: 'Templates Created', desc: '727 active. Served 6 departments. Standardized with SOPs and training documentation.' },
+  { metric: '20K', title: 'Lines of Production Code', desc: 'Accumulated in active VBA templates. All version-controlled with release protocol.' },
+  { metric: '100+', title: 'Templates Created', desc: 'Active across 6 departments. Standardized with SOPs and training documentation.' },
   { metric: '48 releases', title: 'Formal Version Control', desc: 'Numbered releases since 2024. Full SOPs, Quality checklists, training records.' },
   { metric: '6 departments', title: 'Cross-Organization Reach', desc: 'Finance, Purchasing, E-commerce, Inventory, Lab, Operations. 3 simultaneously.' },
 ];
@@ -310,20 +311,20 @@ const controls = [
 ];
 
 const atsText = `Jerrison Chai
-VBA Automation Architect | Full-Stack Developer
+Data Analyst | Systems & Process Optimization
 Kuala Lumpur, Malaysia | jerrisonchai@gmail.com | github.com/Jerrisonchai
 
 PROFESSIONAL SUMMARY
-VBA Automation Architect with 12 years evolving from lab technician to multi-department
-automation lead. Built 700+ VBA templates across 6 departments, developed the
-JARVIS Dashboard reducing daily operations from 20 minutes to 3, and accumulated 695K lines
-of production code. 48 formal version releases with full SOP documentation.
-Currently VBA Business Analyst at Shuei Trading, building AI side projects with OpenClaw.
+Data Analyst and systems optimization specialist with 12 years spanning data analysis,
+Python automation, and advanced Excel. Proficient in Python (pandas, NumPy, web scraping)
+for building data pipelines and automated analysis, supported by advanced Excel/VBA for
+reporting. Built the JARVIS Dashboard reducing daily operations from 20 minutes to 3, and
+automated data workflows across 6 departments. Currently a VBA Business Analyst at Shuei Trading.
 
 TECHNICAL SKILLS
-Automation: VBA (12 yrs), VBS, BAT, PowerShell, Power Query, Task Scheduler, Outlook
+Python & Data: Python, Pandas, NumPy, Playwright/Selenium web scraping, HTML reporting, MySQL (data extraction)
+Excel & Automation: Excel (12 yrs), VBA, Pivot tables, Power Query (M), VBS, BAT, PowerShell, Task Scheduler
 Web: TypeScript/JavaScript (expert), Next.js, React, Tailwind CSS, framer-motion, Node.js
-Python: Pandas, Playwright, web scraping, PowerBI, Tableau, MySQL
 AI/DevOps: OpenClaw, Ollama, DeepSeek API, Git, Docker, Vercel, Supabase
 Business: SOPs, 21CFR compliance, requirements gathering, cross-department collaboration
 
@@ -332,7 +333,7 @@ PROFESSIONAL EXPERIENCE
 VBA Business Analyst | Shuei Trading | 2024–Present
 • Built JARVIS Dashboard (VBS-PS1-BAT-HTML): one-click automation, 20min→3min daily ops
 • Automated email drafting pipeline: OneDrive → VBS → Outlook. PO Approval WatchFolder
-• Led INV team: 727+ active templates, 695K lines of production code. 5-team cross-dept service
+• Led INV team: 100+ active templates, 20K lines of production code. 5-team cross-dept service
 • Built Supplier Comparison System processing 100+ non-standardized supplier files
 • E-commerce monthly reports: Lazada, Shopee, Zalora, Qoo10, eBay. 48 version releases
 • Averaged 80%+ VBA time allocation: 3,348 hours across 2 years
@@ -341,14 +342,13 @@ LIS Project Manager & Lab Assistant Manager | DNA Labs | 2016–2023
 • First VBA: reduced Manager KPI report from 2 days to 3 hours. Cut workload 50%
 • LIS project: 20 report customizations, 7,570 LoC. 5 product search pages (11K LoC JS)
 • COVID-19: managed 150,000 samples with live-forecast system
-• RM26K revenue from 6-month Chinese digital marketing campaign
 • Platform migration (NIPT), ISO documentation, staff training
 
 KEY ACHIEVEMENTS
 12 yrs / 2 co  — Deep Organizational Impact: 8 roles across 2 companies
 20min → 3min   — JARVIS Dashboard: Multi-technology automation system
-695K           — Lines of Production Code: Version-controlled with release protocol
-1,879 templates — 727 active, 6 departments, standardized with SOPs
+20K           — Lines of Production Code: Version-controlled with release protocol
+100+ templates — Active across 6 departments, standardized with SOPs
 48 releases    — Formal version control with Quality checklists since 2024
 
 EDUCATION & LANGUAGES

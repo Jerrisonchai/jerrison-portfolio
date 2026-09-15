@@ -19,7 +19,7 @@ export default function SkillsPage() {
           <p className="section-label mb-2">Technical Capabilities</p>
           <h1 className="text-4xl md:text-5xl font-extrabold text-white mb-4 tracking-tight">Skills & Tools</h1>
           <div className="section-divider mb-4" />
-          <p className="text-zinc-500 text-sm mb-10">12 years of accumulated technical expertise across automation, development, and data.</p>
+          <p className="text-zinc-500 text-sm mb-10">12 years of technical expertise across data analysis, automation, and development.</p>
         </motion.div>
 
         {/* Core Competency */}
@@ -129,16 +129,30 @@ export default function SkillsPage() {
 
 /* ── Core Competency (horizontal bars) ── */
 const coreSkills = [
-  { name: 'VBA Automation (Excel)', level: 98, years: '12 years', desc: 'Macros, templates, user forms, class modules, VBS, BAT, PowerShell integration. 700+ production templates across 6 departments.' },
-  { name: 'Business Process Analysis', level: 95, years: '10 years', desc: 'Workflow optimization, requirement gathering, cross-department process mapping, SOP documentation, 21CFR compliance.' },
+  { name: 'Python & Data Analysis', level: 80, years: '4 years', desc: 'Pandas, NumPy, Playwright/Selenium, web scraping, data cleaning & analysis, HTML reporting. Built automated trading scanners and data pipelines across 900+ tickers.' },
+  { name: 'VBA Automation & Process Optimization', level: 98, years: '12 years', desc: 'VBA, VBS, BAT, PowerShell integration. 100+ production templates across 6 departments. JARVIS Dashboard cut daily operations from 20min to 3min.' },
+  { name: 'Advanced Excel & Data Reporting', level: 95, years: '12 years', desc: 'Pivot tables, Power Query (M), complex formulas, report automation. 48 formal version releases with full SOP documentation.' },
+  { name: 'Business Process Analysis', level: 90, years: '10 years', desc: 'Workflow optimization, requirement gathering, cross-department process mapping, SOP documentation, 21CFR compliance.' },
   { name: 'Web Development', level: 75, years: '6 years', desc: 'TypeScript, JavaScript, Next.js, React, Tailwind CSS, framer-motion. 5 dynamic search pages (11K LoC JS). Multiple AI-built projects.' },
-  { name: 'Python & Data', level: 70, years: '4 years', desc: 'Pandas, Playwright, web scraping, data analysis, Power Query, PowerBI, HTML reporting, MySQL.' },
   { name: 'AI & LLM Operations', level: 65, years: '2 years', desc: 'OpenClaw agentic workflow, Ollama local models, DeepSeek, prompt engineering, 12+ AI-assisted projects.' },
   { name: 'Team Leadership', level: 60, years: '3 years', desc: 'Managed 1 subordinate (Gino, 2026). Cross-department collaboration. Trained staff promoted from Junior to Senior Executive.' },
 ];
 
 /* ── Category skills ── */
 const skillCategories = [
+  {
+    icon: '🐍',
+    title: 'Data Analysis & Python',
+    items: [
+      { name: 'Python (pandas)', level: 'Advanced', pct: 80 },
+      { name: 'NumPy', level: 'Proficient', pct: 70 },
+      { name: 'Web Scraping (Playwright/Selenium)', level: 'Advanced', pct: 80 },
+      { name: 'Pivot Tables', level: 'Expert', pct: 95 },
+      { name: 'Power Query (M)', level: 'Advanced', pct: 85 },
+      { name: 'HTML Reporting', level: 'Proficient', pct: 75 },
+      { name: 'MySQL (data extraction)', level: 'Basic', pct: 30 },
+    ],
+  },
   {
     icon: '⚙️',
     title: 'Automation & Scripting',
@@ -150,19 +164,6 @@ const skillCategories = [
       { name: 'Excel Power Query', level: 'Advanced', pct: 85 },
       { name: 'Task Scheduler', level: 'Proficient', pct: 75 },
       { name: 'Outlook Automation', level: 'Advanced', pct: 85 },
-    ],
-  },
-  {
-    icon: '📊',
-    title: 'Data & Reporting',
-    items: [
-      { name: 'Pivot Tables', level: 'Expert', pct: 95 },
-      { name: 'Power Query (M)', level: 'Advanced', pct: 85 },
-      { name: 'HTML Reporting', level: 'Proficient', pct: 75 },
-      { name: 'PowerBI', level: 'Intermediate', pct: 60 },
-      { name: 'Tableau', level: 'Intermediate', pct: 55 },
-      { name: 'MySQL', level: 'Intermediate', pct: 60 },
-      { name: 'Pandas (Python)', level: 'Proficient', pct: 70 },
     ],
   },
   {
@@ -221,7 +222,7 @@ const tools = [
   'GitHub Desktop', 'OneDrive', 'SharePoint', 'Outlook', 'SAP', 'Power Automate',
   'PowerShell ISE', 'Task Scheduler', 'Docker Desktop', 'Windows Terminal',
   'Vercel CLI', 'Node.js', 'npm', 'pnpm', 'Ollama', 'OpenClaw Gateway',
-  'Supabase', 'Android Studio', 'Tableau', 'PowerBI', 'MySQL Workbench',
+  'Supabase', 'Android Studio', 'MySQL Workbench',
   'Playwright', 'Puppeteer', 'Brave Browser', 'Telegram',
 ];
 

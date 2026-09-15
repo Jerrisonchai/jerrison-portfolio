@@ -50,13 +50,13 @@ export default function AboutPage() {
               My first VBA macro was simple: automate a repetitive data entry task that was eating hours of lab time. It worked. That moment of seeing a machine do 2 days of work in 3 hours changed everything. I wasn't just a lab technician anymore — I was an <span className="text-white">automation developer</span>.
             </p>
             <p>
-              Over the next decade, I built <span className="text-white">700+ templates</span> across six departments — Finance, Purchasing, E-commerce, Inventory, Lab Services, and Operations. I translated departmental chaos into structured workflows, non-standardized supplier files into comparable data, and multi-step daily tasks into one-click operations.
+              Over the next decade, I built <span className="text-white">100+ templates</span> across six departments — Finance, Purchasing, E-commerce, Inventory, Lab Services, and Operations. I translated departmental chaos into structured workflows, non-standardized supplier files into comparable data, and multi-step daily tasks into one-click operations.
             </p>
             <p>
               The peak of this journey is the <span className="text-accent font-medium">JARVIS Dashboard</span> — a VBS-PS1-BAT-HTML system that reduced daily INV operations from 20 minutes to 3. It's not just code; it's the culmination of 12 years of understanding how people work, where processes break, and how to bridge the gap with technology.
             </p>
             <p>
-              In 2024, I joined <span className="text-white">Shuei Trading Sdn Bhd</span> as a VBA Business Analyst — bringing everything I built at DNA Labs into a new industry. Here I built the <span className="text-accent font-medium">JARVIS Dashboard</span> (VBS-PS1-BAT-HTML), a Supplier Comparison System, and e-commerce reporting for 5 platforms — all while maintaining 727+ templates and completing 48 version releases across 3,348 VBA hours.
+              In 2024, I joined <span className="text-white">Shuei Trading Sdn Bhd</span> as a VBA Business Analyst — bringing everything I built at DNA Labs into a new industry. Here I built the <span className="text-accent font-medium">JARVIS Dashboard</span> (VBS-PS1-BAT-HTML), a Supplier Comparison System, and e-commerce reporting for 5 platforms — all while maintaining 100+ templates and completing 48 version releases across 3,348 VBA hours.
             </p>
           </div>
         </motion.section>
@@ -120,8 +120,8 @@ const philosophy = [
 
 const stats = [
   { value: '12', label: 'Years' },
-  { value: '700+', label: 'Templates' },
-  { value: '695K', label: 'Lines of Code' },
+  { value: '100+', label: 'Templates' },
+  { value: '20K', label: 'Lines of Code' },
   { value: '6', label: 'Departments Served' },
   { value: '48+', label: 'Releases' },
   { value: '4,100+', label: 'VBA Hours' },

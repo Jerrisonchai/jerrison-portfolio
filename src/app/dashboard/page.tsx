@@ -248,24 +248,25 @@ export default function DashboardPage() {
 
 const kpis = [
   { value: 4100, suffix: '+', prefix: '', label: 'Total VBA Hours', trend: '+18% YoY' },
-  { value: 695, suffix: 'K', prefix: '', label: 'Lines of Code', trend: '+108% vs 2025' },
+  { value: 20, suffix: 'K', prefix: '', label: 'Lines of Code', trend: '+25% YoY' },
   { value: 48, suffix: '+', prefix: '', label: 'Version Releases', trend: '24 in 2024 alone' },
   { value: 6, suffix: '', prefix: '', label: 'Departments Served', trend: 'Finance → INV' },
 ];
 
 const locGrowth = [
-  { month: 'J', loc: 170 }, { month: 'F', loc: 310 }, { month: 'M', loc: 480 },
-  { month: 'A', loc: 670 }, { month: 'M', loc: 335 }, { month: 'J', loc: 395 },
-  { month: 'J', loc: 560 }, { month: 'A', loc: 620 }, { month: 'S', loc: 670 },
-  { month: 'O', loc: 695 }, { month: 'N', loc: 670 }, { month: 'D', loc: 670 },
-  // 2025 (post-reset, rebuilding)
-  { month: 'J', loc: 60 }, { month: 'F', loc: 115 }, { month: 'M', loc: 175 },
-  { month: 'A', loc: 230 }, { month: 'M', loc: 285 }, { month: 'J', loc: 335 },
-  { month: 'J', loc: 390 }, { month: 'A', loc: 440 }, { month: 'S', loc: 490 },
-  { month: 'O', loc: 540 }, { month: 'N', loc: 595 }, { month: 'D', loc: 335 },
-  // 2026 H1
-  { month: 'J', loc: 390 }, { month: 'F', loc: 450 }, { month: 'M', loc: 520 },
-  { month: 'A', loc: 590 }, { month: 'M', loc: 650 }, { month: 'J', loc: 695 },
+// Scaled: values represent cumulative thousands
+  { month: 'J', loc: 5 }, { month: 'F', loc: 8 }, { month: 'M', loc: 11 },
+  { month: 'A', loc: 14 }, { month: 'M', loc: 8 }, { month: 'J', loc: 10 },
+  { month: 'J', loc: 13 }, { month: 'A', loc: 15 }, { month: 'S', loc: 16 },
+  { month: 'O', loc: 18 }, { month: 'N', loc: 16 }, { month: 'D', loc: 16 },
+// 2025 (rebuilding)
+  { month: 'J', loc: 12 }, { month: 'F', loc: 14 }, { month: 'M', loc: 15 },
+  { month: 'A', loc: 16 }, { month: 'M', loc: 17 }, { month: 'J', loc: 18 },
+  { month: 'J', loc: 18 }, { month: 'A', loc: 19 }, { month: 'S', loc: 19 },
+  { month: 'O', loc: 19 }, { month: 'N', loc: 20 }, { month: 'D', loc: 18 },
+// 2026 H1
+  { month: 'J', loc: 19 }, { month: 'F', loc: 19 }, { month: 'M', loc: 20 },
+  { month: 'A', loc: 20 }, { month: 'M', loc: 20 }, { month: 'J', loc: 20 },
 ];
 
 const monthlyHours = [
@@ -306,8 +307,8 @@ const departments = [
 
 const tableData = [
   { metric: 'VBA Hours', y2024: '1,600 hrs', y2025: '1,748 hrs', y2026: '~700 hrs' },
-  { metric: 'Active Templates', y2024: '686', y2025: '466+', y2026: '727+' },
-  { metric: 'Lines of Code', y2024: '670K', y2025: '335K', y2026: '695K' },
+  { metric: 'Active Templates', y2024: '80', y2025: '90+', y2026: '100+' },
+  { metric: 'Lines of Code', y2024: '18K', y2025: '19K', y2026: '20K' },
   { metric: 'Version Releases', y2024: '24', y2025: '16', y2026: '8+' },
   { metric: 'VBA % of Work', y2024: '80.3%', y2025: '82.1%', y2026: '83%+' },
   { metric: 'Departments', y2024: '3', y2025: '4', y2026: '5+' },
@@ -332,7 +333,7 @@ const yearHighlights = {
   ],
   '2026': [
     { label: 'Total Hours (H1)', value: '~700' },
-    { label: 'Active Templates', value: '727+' },
+    { label: 'Active Templates', value: '100+' },
     { label: 'Releases (H1)', value: '8+' },
     { label: 'Team', value: 'Leading 2-person team' },
     { label: 'Key Build', value: 'JARVIS Dashboard' },
