@@ -130,11 +130,11 @@ export default function SkillsPage() {
 /* ── Core Competency (horizontal bars) ── */
 const coreSkills = [
   { name: 'Python & Data Analysis', level: 80, years: '4 years', desc: 'Pandas, NumPy, Playwright/Selenium, web scraping, data cleaning & analysis, HTML reporting. Built automated trading scanners and data pipelines across 900+ tickers.' },
-  { name: 'VBA Automation & Process Optimization', level: 98, years: '12 years', desc: 'VBA, VBS, BAT, PowerShell integration. 100+ production templates across 6 departments. JARVIS Dashboard cut daily operations from 20min to 3min.' },
-  { name: 'Advanced Excel & Data Reporting', level: 95, years: '12 years', desc: 'Pivot tables, Power Query (M), complex formulas, report automation. 50+ formal version releases with full SOP documentation.' },
+  { name: 'VBA Automation & Process Optimization', level: 98, years: '10 years', desc: 'VBA, VBS, BAT, PowerShell integration. 100+ production templates across 6 departments. JARVIS Dashboard cut daily operations from 20min to 3min.' },
+  { name: 'Advanced Excel & Data Reporting', level: 95, years: '10 years', desc: 'Pivot tables, Power Query (M), complex formulas, report automation. 50+ formal version releases with full SOP documentation.' },
   { name: 'Business Process Analysis', level: 90, years: '10 years', desc: 'Workflow optimization, requirement gathering, cross-department process mapping, SOP documentation, 21CFR compliance.' },
   { name: 'Web Development', level: 75, years: '6 years', desc: 'TypeScript, JavaScript, Next.js, React, Tailwind CSS, framer-motion. 5 dynamic search pages (11K LoC JS). Multiple AI-built projects.' },
-  { name: 'AI & LLM Operations', level: 65, years: '2 years', desc: 'OpenClaw agentic workflow, Ollama local models, DeepSeek, prompt engineering, 12+ AI-assisted projects.' },
+  { name: 'AI & LLM Operations', level: 65, years: '2 years', desc: 'OpenClaw agentic workflow, Ollama local models, DeepSeek, prompt engineering. 12+ personal AI hobby projects (self-taught).' },
   { name: 'Team Leadership', level: 60, years: '3 years', desc: 'Managed 1 subordinate (Gino, 2026). Cross-department collaboration. Trained staff promoted from Junior to Senior Executive.' },
 ];
 

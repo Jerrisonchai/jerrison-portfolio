@@ -5,7 +5,7 @@
 
 ## Professional Summary
 
-VBA Automation Architect with 12 years at a single company, evolving from lab technician to multi-department automation lead. Built 700+ Excel VBA templates, 695K lines of code, and a JARVIS Dashboard that reduced daily operations from 20 minutes to 3. Delivered 48+ version releases across Finance, Purchasing, E-commerce, Inventory, and Lab — averaging 80%+ of work hours in automation.
+VBA Automation Architect with 12+ years — currently VBA Business Analyst at Shuei Trading, formerly at DNA Laboratories — evolving from lab technician to multi-department automation lead. Built 700+ Excel VBA templates, 695K lines of code, and a JARVIS Dashboard that reduced daily operations from 20 minutes to 3. Delivered 48+ version releases across Finance, Purchasing, E-commerce, Inventory, and Lab — averaging 80%+ of work hours in automation.
 
 ---
 
@@ -25,9 +25,9 @@ VBA Automation Architect with 12 years at a single company, evolving from lab te
 
 ## Work Experience
 
-### DNA Laboratories Sdn Bhd — 12 Years, 8 Roles
+### Shuei Trading Sdn Bhd (2024–Present) · DNA Laboratories Sdn Bhd (2014–2023)
 
-**2023–Present: Software Lead & VBA Automation Architect** (IT Dept + INV Team)
+**2024–Present: VBA Business Analyst — Shuei Trading** (Software Lead & VBA Automation Architect)
 Built the JARVIS automation ecosystem serving Inventory, Lab, and multi-department reporting. Manage one subordinate (Gino). Reduced daily INV operations from 20 minutes to 3 minutes. Built automated email drafting pipeline (OneDrive → VBS → Outlook) and PO Approval WatchFolder (auto-download → process → draft). 727 active templates, 695K lines of code.
 
 **2024–2025: VBA Developer, Multi-Department** (Finance, Purchasing, E-commerce)
