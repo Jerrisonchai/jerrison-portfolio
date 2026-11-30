@@ -35,7 +35,7 @@ export const metadata: Metadata = {
     siteName: 'Jerrison Chai — Portfolio',
     url: baseUrl,
     title: 'Jerrison Chai — VBA Automation Architect & Full-Stack Developer',
-    description: '12 years in VBA automation. 100+ templates, 20K LoC, 50+ releases. JARVIS Dashboard builder.',
+    description: '10 years in VBA automation. 100+ templates, 20K LoC, 50+ releases. JARVIS Dashboard builder.',
     images: [{ url: ogImage, width: 1200, height: 630, alt: 'Jerrison Chai Portfolio' }],
   },
   twitter: {
@@ -70,7 +70,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               '@type': 'Person',
               name: 'Jerrison Chai',
               jobTitle: 'VBA Business Analyst & Automation Architect',
-              description: '12 years in VBA automation, process improvement, and full-stack development. 100+ templates, 20K lines of code, JARVIS Dashboard builder.',
+              description: '10 years in VBA automation, process improvement, and full-stack development. 100+ templates, 20K lines of code, JARVIS Dashboard builder.',
               url: 'https://jerrison-portfolio.vercel.app',
               sameAs: [
                 'https://github.com/Jerrisonchai',

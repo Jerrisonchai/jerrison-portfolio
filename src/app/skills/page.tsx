@@ -19,7 +19,7 @@ export default function SkillsPage() {
           <p className="section-label mb-2">Technical Capabilities</p>
           <h1 className="text-4xl md:text-5xl font-extrabold text-white mb-4 tracking-tight">Skills & Tools</h1>
           <div className="section-divider mb-4" />
-          <p className="text-zinc-500 text-sm mb-10">12 years of technical expertise across data analysis, automation, and development.</p>
+          <p className="text-zinc-500 text-sm mb-10">10 years of technical expertise across data analysis, automation, and development.</p>
         </motion.div>
 
         {/* Core Competency */}

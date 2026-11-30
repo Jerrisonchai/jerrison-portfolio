@@ -249,7 +249,7 @@ function ResumeSection({ title, icon, children }: { title: string; icon: string;
 
 const summary = (
   <p className="text-zinc-400 text-xs leading-relaxed">
-    Data Analyst and systems optimization specialist with 12 years spanning data analysis, Python automation, and
+    Data Analyst and systems optimization specialist with 10 years spanning data analysis, Python automation, and
     advanced Excel. Proficient in Python (pandas, NumPy, web scraping) for building data pipelines and automated
     analysis, supported by advanced Excel/VBA for reporting. Built the JARVIS Dashboard reducing daily operations
     from 20 minutes to 3, and automated data workflows across 6 departments. Currently a VBA Business Analyst at
@@ -259,7 +259,7 @@ const summary = (
 
 const skillGroups = [
   { cat: 'Python & Data Analysis', items: 'Python, Pandas, NumPy, Playwright/Selenium web scraping, data pipelines, HTML reporting, MySQL (data extraction).' },
-  { cat: 'Advanced Excel & Automation', items: 'Excel (12 yrs), VBA, Pivot tables, Power Query (M), VBS, BAT, PowerShell, Task Scheduler, Outlook automation. 100+ templates, 50+ releases.' },
+  { cat: 'Advanced Excel & Automation', items: 'Excel (10 yrs), VBA, Pivot tables, Power Query (M), VBS, BAT, PowerShell, Task Scheduler, Outlook automation. 100+ templates, 50+ releases.' },
   { cat: 'Web & Frontend', items: 'TypeScript / JavaScript (expert), Next.js, React, Tailwind CSS v4, framer-motion, HTML5, CSS3, Node.js.' },
   { cat: 'AI & DevOps', items: 'OpenClaw agentic AI, Ollama local LLMs, DeepSeek API, 12+ AI-built projects, Git, Docker, Vercel, Supabase.' },
   { cat: 'Business', items: 'SOP documentation, 21CFR compliance, requirements gathering, cross-department collaboration, team leadership.' },
@@ -315,7 +315,7 @@ Data Analyst | Systems & Process Optimization
 Kuala Lumpur, Malaysia | jerrisonchai@gmail.com | github.com/Jerrisonchai
 
 PROFESSIONAL SUMMARY
-Data Analyst and systems optimization specialist with 12 years spanning data analysis,
+Data Analyst and systems optimization specialist with 10 years spanning data analysis,
 Python automation, and advanced Excel. Proficient in Python (pandas, NumPy, web scraping)
 for building data pipelines and automated analysis, supported by advanced Excel/VBA for
 reporting. Built the JARVIS Dashboard reducing daily operations from 20 minutes to 3, and
@@ -323,7 +323,7 @@ automated data workflows across 6 departments. Currently a VBA Business Analyst 
 
 TECHNICAL SKILLS
 Python & Data: Python, Pandas, NumPy, Playwright/Selenium web scraping, HTML reporting, MySQL (data extraction)
-Excel & Automation: Excel (12 yrs), VBA, Pivot tables, Power Query (M), VBS, BAT, PowerShell, Task Scheduler
+Excel & Automation: Excel (10 yrs), VBA, Pivot tables, Power Query (M), VBS, BAT, PowerShell, Task Scheduler
 Web: TypeScript/JavaScript (expert), Next.js, React, Tailwind CSS, framer-motion, Node.js
 AI/DevOps: OpenClaw, Ollama, DeepSeek API, Git, Docker, Vercel, Supabase
 Business: SOPs, 21CFR compliance, requirements gathering, cross-department collaboration
