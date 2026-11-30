@@ -108,7 +108,7 @@ export default function SkillsPage() {
           <div className="grid sm:grid-cols-3 gap-3">
             {languages.map((l) => (
               <div key={l.name} className="card text-center">
-                <div className="text-2xl mb-2">{l.flag}</div>
+                <div className="text-[11px] font-mono text-accent inline-block bg-accent/10 border border-accent/20 rounded-md px-2 py-0.5 mb-2">{l.code}</div>
                 <h3 className="text-white font-semibold text-sm mb-1">{l.name}</h3>
                 <p className="text-zinc-500 text-xs">{l.level}</p>
                 <p className="text-zinc-600 text-[10px] mt-1">{l.context}</p>
@@ -228,7 +228,7 @@ const tools = [
 
 /* ── Languages ── */
 const languages = [
-  { flag: '🇬🇧', name: 'English', level: 'Professional working', context: 'Business, documentation, technical writing, bilingual websites' },
-  { flag: '🇨🇳', name: 'Chinese (中文)', level: 'Native / Bilingual', context: 'Marketing translation, bilingual content, documentation' },
-  { flag: '🇲🇾', name: 'Bahasa Malaysia', level: 'Conversational', context: 'Local communication, basic workplace usage' },
+  { code: 'EN', name: 'English', level: 'Professional working', context: 'Business, documentation, technical writing, bilingual websites' },
+  { code: '中文', name: 'Chinese', level: 'Native / Bilingual', context: 'Marketing translation, bilingual content, documentation' },
+  { code: 'BM', name: 'Bahasa Malaysia', level: 'Conversational', context: 'Local communication, basic workplace usage' },
 ];

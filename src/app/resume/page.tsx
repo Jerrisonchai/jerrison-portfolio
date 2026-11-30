@@ -174,9 +174,9 @@ export default function ResumePage() {
                   <ResumeSection title="Education & Languages" icon="🎓">
                     <div className="flex flex-wrap gap-x-8 gap-y-2 text-xs text-zinc-400">
                       <span>🎓 Honoured Degree in Microbiology from UPM (graduate on 2010)</span>
-                      <span>🇬🇧 English (Professional working)</span>
-                      <span>🇨🇳 Chinese (Native / Bilingual)</span>
-                      <span>🇲🇾 Bahasa Malaysia (Conversational)</span>
+                      <span>EN · English (Professional working)</span>
+                      <span>中文 · Chinese (Native / Bilingual)</span>
+                      <span>BM · Bahasa Malaysia (Conversational)</span>
                     </div>
                   </ResumeSection>
                 )}

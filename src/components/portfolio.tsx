@@ -205,8 +205,8 @@ const heroMetrics = [
 const skills = [
   { icon: '⚙️', cat: 'VBA & Excel Automation', items: 'Macros, VBS, BAT, PowerShell, JARVIS Dashboard. 100+ templates, process automation, version control, 21CFR compliance.' },
   { icon: '🖥️', cat: 'Web Development', items: 'TypeScript, JavaScript, Next.js, React, Tailwind CSS, framer-motion, HTML/CSS. 5 dynamic product search webpages built.' },
-  { icon: '🐍', cat: 'Python & Data', items: 'Pandas, Playwright, web scraping (Puppeteer, aiolimiter), Power Query, PowerBI, Tableau, MySQL.' },
-  { icon: '🤖', cat: 'AI & LLM Operations', items: 'OpenClaw agentic workflow, Ollama local models, DeepSeek, ChatGPT. 12+ AI-assisted projects built and deployed.' },
+  { icon: '🐍', cat: 'Python & Data', items: 'Pandas, Playwright, web scraping (Puppeteer, aiolimiter), Power Query, MySQL.' },
+  { icon: '🤖', cat: 'AI & LLM Operations', items: 'OpenClaw agentic workflow, Ollama local models, DeepSeek, ChatGPT. 12+ personal AI hobby projects (self-taught).' },
   { icon: '📊', cat: 'Data Analysis & Reporting', items: 'Pivot tables, sales dashboards, Power Query, HTML reporting, LIS data-mapping, SharePoint.' },
   { icon: '☁️', cat: 'DevOps & Tools', items: 'Git, GitHub, Docker, Vercel, Task Scheduler, OneDrive, Outlook automation, SAP.' },
   { icon: '👥', cat: 'Team Leadership', items: 'Managed subordinate (Gino), trained lab staff, cross-department collaboration with 6 departments.' },
