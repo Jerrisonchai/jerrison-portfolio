@@ -39,7 +39,6 @@ export function Portfolio() {
             </p>
             <div className="flex justify-center gap-4 flex-wrap">
               <a href="/experience" className="btn-primary">View Experience</a>
-              <a href="/jerrison-resume.pdf" className="btn-secondary">Download Resume ↓</a>
             </div>
           </motion.div>
 
