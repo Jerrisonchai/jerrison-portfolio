@@ -95,11 +95,6 @@ export function Nav() {
                 </li>
               );
             })}
-            <li>
-              <a href="/jerrison-resume.pdf" className="btn-primary text-xs !py-2 !px-4">
-                Resume ↓
-              </a>
-            </li>
           </ul>
 
           {/* Mobile hamburger */}
@@ -144,11 +139,6 @@ export function Nav() {
                     </li>
                   );
                 })}
-                <li className="pt-2">
-                  <a href="/jerrison-resume.pdf" className="btn-primary text-sm w-full justify-center" onClick={() => setOpen(false)}>
-                    Download Resume ↓
-                  </a>
-                </li>
               </ul>
             </motion.div>
           )}
