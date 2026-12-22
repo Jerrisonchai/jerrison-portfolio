@@ -3,9 +3,9 @@ export const runtime = 'nodejs';
 import { NextRequest, NextResponse } from 'next/server';
 import nodemailer from 'nodemailer';
 
-const SENDER = '[REDACTED EMAIL]';
-const SENDER_PASS = '[REDACTED APP PASSWORD]';
-const RECIPIENT = 'jerrisonchai@gmail.com';
+const SENDER = process.env.GMAIL_USER || '';
+const SENDER_PASS = process.env.GMAIL_APP_PASSWORD || '';
+const RECIPIENT = process.env.CONTACT_RECIPIENT || 'jerrisonchai@gmail.com';
 
 interface ContactBody {
   name: string;
@@ -24,6 +24,9 @@ function validate(body: ContactBody): string | null {
 
 export async function POST(req: NextRequest) {
   try {
+    if (!SENDER || !SENDER_PASS) {
+      return NextResponse.json({ success: false, error: 'Contact form is not configured. Please email directly.' }, { status: 503 });
+    }
     const body: ContactBody = await req.json();
 
     // Validate
